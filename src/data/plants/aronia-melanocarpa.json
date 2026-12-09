@@ -1,0 +1,252 @@
+{
+  "slug": "aronia-melanocarpa",
+  "names": {
+    "de": "Schwarze Apfelbeere (Aronia)",
+    "en": "Black chokeberry",
+    "latin": "Aronia melanocarpa"
+  },
+  "family": {
+    "de": "Rosengewächse",
+    "en": "Rose family",
+    "latin": "Rosaceae"
+  },
+  "description": {
+    "de": "Die Schwarze Apfelbeere ist ein sommergrüner Strauch aus dem östlichen Nordamerika, der in Mitteleuropa vor allem als Obststrauch angebaut wird. Im Frühjahr trägt er weiße bis zartrosa Blütendolden, im Herbst färbt sich das Laub leuchtend rot. Die kleinen, fast schwarzen Früchte sehen aus wie winzige Äpfelchen und schmecken roh herb, zusammenziehend und leicht bitter; deshalb kommen sie meist als Saft, Marmelade oder Trockenfrucht auf den Tisch. Auffällig ist der hohe Gehalt an dunklen Pflanzenfarbstoffen (Anthocyane) und Gerbstoffen. Die Kerne enthalten geringe Mengen Amygdalin, aus dem im Körper Blausäure frei werden kann; nach Einschätzung des Max Rubner-Instituts sind übliche Verzehrmengen verarbeiteter Beeren unproblematisch. Gesundheitsversprechen, wie sie für Aronia-Produkte oft werben, sind nach Angaben der Verbraucherzentrale überwiegend nicht belegt.",
+    "en": "The black chokeberry is a deciduous shrub from eastern North America that is grown in central Europe mainly as a fruit bush. In spring it carries white to pale pink flower clusters, and in autumn the foliage turns bright red. The small, almost black fruits look like tiny apples and taste astringent, tart and slightly bitter when raw, which is why they are usually eaten as juice, jam or dried fruit. Their high content of dark plant pigments (anthocyanins) and tannins stands out. The seeds contain small amounts of amygdalin, from which hydrogen cyanide can be released in the body; the German Max Rubner Institute regards usual intakes of processed berries as harmless. Health claims such as those often used to market chokeberry products are, according to the German consumer advice centre, largely unproven."
+  },
+  "teaser": {
+    "de": "Fast schwarze, herb-zusammenziehende Beeren an einem anspruchslosen Strauch mit roter Herbstfärbung.",
+    "en": "Almost black, astringent berries on an undemanding shrub with red autumn colour."
+  },
+  "uses": [
+    {
+      "form": "raw",
+      "target": [
+        "nutrition"
+      ],
+      "internal_external": "internal",
+      "plant_part": "fruit",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Die Früchte schmecken roh sehr herb und gelten als am besten verarbeitet (gekocht, als Saft oder Marmelade). Sie sind reich an Pektin und eignen sich deshalb gut zum Gelieren. Kleine Portionen frischer Beeren gelten laut Verbraucherzentrale als unbedenklich.",
+        "en": "Raw, the fruits taste very astringent and are best processed (cooked, as juice or jam). They are rich in pectin and therefore set well. According to the consumer advice centre, small portions of fresh berries are considered harmless."
+      },
+      "source_ids": [
+        "src_pfaf_aronia",
+        "src_vz_aronia"
+      ]
+    },
+    {
+      "form": "raw",
+      "target": [
+        "nutrition"
+      ],
+      "internal_external": "internal",
+      "plant_part": "fruit",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Verarbeitung zu Saft (auch als Konzentrat), Nektar, Marmelade oder Trockenfrucht wie Rosinen; getrocknete Pressrückstände finden sich in Tees, Smoothies und Nahrungsergänzungsmitteln. Reiner Saft ist sehr sauer und enthält Sorbit, der bei empfindlichen Personen Durchfall und Blähungen auslösen kann.",
+        "en": "Processing into juice (also concentrate), nectar, jam or raisin-like dried fruit; dried pomace appears in teas, smoothies and supplements. Pure juice is very tart and contains sorbitol, which can cause diarrhoea and flatulence in sensitive people."
+      },
+      "source_ids": [
+        "src_wp_de_aronia",
+        "src_vz_aronia"
+      ]
+    },
+    {
+      "form": "tea",
+      "target": [
+        "immune"
+      ],
+      "internal_external": "internal",
+      "plant_part": "fruit",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Ein Aufguss der Beeren wird traditionell bei Erkältungen getrunken (Angabe aus PFAF). Ein Wirksamkeitsnachweis liegt nicht vor; die EU-Behörde EFSA hat Werbeaussagen wie Schutz vor oxidativen Schäden 2011 nicht zugelassen.",
+        "en": "An infusion of the berries is traditionally drunk for colds (PFAF). There is no proof of efficacy; the EU authority EFSA did not approve claims such as protection from oxidative damage in 2011."
+      },
+      "source_ids": [
+        "src_pfaf_aronia",
+        "src_vz_aronia"
+      ]
+    },
+    {
+      "form": "raw",
+      "target": [
+        "nutrition"
+      ],
+      "internal_external": "internal",
+      "plant_part": "fruit",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Der dunkle Fruchtsaft wird zusätzlich als natürlicher Lebensmittelfarbstoff verwendet, weil die Anthocyane kräftig färben.",
+        "en": "The dark juice is also used as a natural food colouring because the anthocyanins colour strongly."
+      },
+      "source_ids": [
+        "src_wp_de_aronia"
+      ]
+    }
+  ],
+  "season": {
+    "active_months": [
+      4,
+      5,
+      8,
+      9,
+      10
+    ],
+    "harvest_part": {
+      "de": "reife Früchte (August bis Oktober)",
+      "en": "ripe fruits (August to October)"
+    }
+  },
+  "safety": {
+    "warnings": {
+      "de": "Kerne enthalten wenig Amygdalin (laut Wikipedia/MRI etwa 0,6-1,2 mg je 100 g Frischfrucht); übliche Mengen verarbeiteter Beeren gelten als unbedenklich, Erhitzen senkt den Blausäuregehalt. Sorbit kann Durchfall und Blähungen auslösen, Gerbstoffe den Magen reizen. Extrakte (Kapseln, Pulver) sind in der Zusammensetzung oft unbekannt. Haustiere: Die Art steht nicht in der ASPCA-Liste, eine Angabe ist daher nicht belegt.",
+      "en": "Seeds contain little amygdalin (about 0.6-1.2 mg per 100 g fresh fruit according to Wikipedia/MRI); usual amounts of processed berries are considered harmless, and heating lowers the cyanide content. Sorbitol can cause diarrhoea and flatulence, tannins can irritate the stomach. The composition of extracts (capsules, powders) is often unknown. Pets: the species is not in the ASPCA list, so no statement is verified."
+    },
+    "external_only": false,
+    "toxicity_level": "none",
+    "pregnancy": {
+      "status": "unknown",
+      "note": {
+        "de": "Für Beeren als Lebensmittel keine Bedenken bekannt; für Extrakte und Nahrungsergänzungsmittel fehlen Daten.",
+        "en": "No concerns known for berries as food; no data for extracts and supplements."
+      }
+    },
+    "lactation": {
+      "status": "unknown",
+      "note": {
+        "de": "Für Extrakte und Nahrungsergänzungsmittel fehlen Daten.",
+        "en": "No data for extracts and supplements."
+      }
+    },
+    "children": {
+      "status": "unknown",
+      "note": {
+        "de": "Kleine Portionen verarbeiteter Beeren gelten als unbedenklich; Kerne nicht zerbeißen lassen.",
+        "en": "Small portions of processed berries are considered harmless; do not let children chew the seeds."
+      }
+    },
+    "contraindications": [
+      {
+        "de": "Eisenmangel: Proanthocyanidine in Extrakten können Eisen binden (ärztlich abklären).",
+        "en": "Iron deficiency: proanthocyanidins in extracts can bind iron (seek medical advice)."
+      },
+      {
+        "de": "Krebstherapie: Aronia-Präparate nur nach Rücksprache mit dem Behandlungsteam.",
+        "en": "Cancer treatment: chokeberry supplements only after consulting the treating team."
+      }
+    ],
+    "drug_interactions": []
+  },
+  "classical_quotes": [],
+  "sources": [
+    {
+      "id": "src_wp_de_aronia",
+      "type": "wikipedia",
+      "title": "Apfelbeeren (Wikipedia DE)",
+      "url": "https://de.wikipedia.org/wiki/Apfelbeeren",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_pfaf_aronia",
+      "type": "book",
+      "title": "Plants For A Future - Aronia melanocarpa",
+      "url": "https://pfaf.org/user/Plant.aspx?LatinName=Aronia+melanocarpa",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_vz_aronia",
+      "type": "monograph",
+      "title": "Verbraucherzentrale - Trendbeere Aronia",
+      "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/nahrungsergaenzungsmittel/trendbeere-aronia-7899",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "image": {
+    "filename": "aronia-melanocarpa.webp",
+    "alt": {
+      "de": "Foto von Schwarze Apfelbeere (Aronia melanocarpa)",
+      "en": "Photo of black chokeberry (Aronia melanocarpa)"
+    },
+    "license": "CC0",
+    "author": "I.Sáček, senior",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aronia_melanocarpa_6329.JPG"
+  },
+  "constituents": [
+    {
+      "name": "Anthocyane",
+      "category": "flavonoid",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Dunkle Pflanzenfarbstoffe, die den Beeren die fast schwarze Farbe geben; Menge je nach Sorte unterschiedlich.",
+        "en": "Dark plant pigments that give the berries their near-black colour; amounts vary by cultivar."
+      }
+    },
+    {
+      "name": "Proanthocyanidine (Gerbstoffe)",
+      "category": "tannin",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Ursache der herben, zusammenziehenden Note; können in Extrakten Eisen binden und empfindlichen Magen reizen.",
+        "en": "Cause of the astringent taste; in extracts they can bind iron and may irritate a sensitive stomach."
+      }
+    },
+    {
+      "name": "Amygdalin",
+      "category": "glycoside",
+      "plant_part": "seed",
+      "note": {
+        "de": "Blausäure-abspaltendes Glykosid in den Kernen, etwa 0,6-1,2 mg je 100 g Frischfrucht; durch Erhitzen sinkt der Gehalt.",
+        "en": "Cyanogenic glycoside in the seeds, about 0.6-1.2 mg per 100 g fresh fruit; heating reduces it."
+      },
+      "percent_range": "0.6-1.2 mg/100 g"
+    },
+    {
+      "name": "Pektin",
+      "category": "polysaccharide",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Hoher Pektingehalt: die Früchte gelieren gut zu Marmelade.",
+        "en": "High pectin content: the fruits set well into jam."
+      }
+    },
+    {
+      "name": "Sorbit",
+      "category": "other",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Zuckeralkohol; reiner Saft kann bis etwa 10 % enthalten und bei empfindlichen Personen abführend wirken.",
+        "en": "Sugar alcohol; pure juice can contain up to about 10% and may act as a laxative in sensitive people."
+      }
+    },
+    {
+      "name": "Vitamin C und weitere Vitamine",
+      "category": "vitamin",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Laut Wikipedia sind Vitamin C, K, B2 und Folsäure enthalten; Mengenangaben nennt die Quelle nicht.",
+        "en": "According to Wikipedia vitamins C, K, B2 and folate are present; the source gives no amounts."
+      }
+    }
+  ],
+  "harvest": [
+    {
+      "plant_part": "fruit",
+      "best_months": [
+        8,
+        9,
+        10
+      ],
+      "time_of_day": {
+        "de": "Reife Beeren pflücken, wenn sie tiefschwarz und leicht weich sind.",
+        "en": "Pick ripe berries when deep black and slightly soft."
+      },
+      "drying": {
+        "de": "Wie Rosinen trocknen oder gleich zu Saft und Marmelade verarbeiten; auch einfrieren.",
+        "en": "Dry like raisins or process straight into juice and jam; also freezes well."
+      }
+    }
+  ]
+}

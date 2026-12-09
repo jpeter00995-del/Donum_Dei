@@ -1,0 +1,283 @@
+{
+  "slug": "citrus-limon",
+  "names": {
+    "de": "Zitrone",
+    "en": "Lemon",
+    "latin": "Citrus limon"
+  },
+  "family": {
+    "de": "Rautengewächse",
+    "en": "Rue family",
+    "latin": "Rutaceae"
+  },
+  "description": {
+    "de": "Die Zitrone ist eine Kreuzung aus Bitterorange und Zitronatzitrone und entstand vermutlich im Norden Indiens; erste sichere Belege stammen aus der Zeit um das Jahr 1000 aus China und dem Mittelmeerraum. Sie wächst als immergrüner, rasch wachsender kleiner Baum, dessen junge Triebe dünne Dornen tragen. Von allen gewerblich genutzten Zitrusarten ist sie besonders kälteempfindlich: Bei etwa 12,5 Grad stellen die Wurzeln ihre Aktivität fast ein, was zum Blattabwurf führen kann. In Mitteleuropa wird sie deshalb als Kübelpflanze gehalten, steht von Mitte Mai bis zum ersten Frost draußen und überwintert hell und kühl (PFAF empfiehlt mindestens 4 Grad). Die Früchte enthalten etwa 51 bis 52 mg Vitamin C je 100 g und viel Zitronensäure. Wichtig für Tierhalter: Die ASPCA führt die Zitrone als für Hunde, Katzen und Pferde giftig; Schalen und Pflanzenteile enthalten ätherische Öle und Psoralene.",
+    "en": "The lemon is a cross between bitter orange and citron and probably arose in northern India; the first reliable records date from around the year 1000 from China and the Mediterranean. It grows as an evergreen, fast-growing small tree whose young shoots bear thin thorns. Of all commercially grown citrus it is especially cold-sensitive: at about 12.5 degrees the roots almost stop working, which can lead to leaf drop. In central Europe it is therefore kept as a container plant, standing outdoors from mid-May until the first frost and overwintering bright and cool (PFAF recommends at least 4 degrees). The fruit contains about 51 to 52 mg vitamin C per 100 g and plenty of citric acid. Important for pet owners: the ASPCA lists the lemon as toxic to dogs, cats and horses; peel and plant parts contain essential oils and psoralens."
+  },
+  "teaser": {
+    "de": "Kübelpflanze mit duftenden Blüten und gelben Früchten — frostempfindlich, hell und kühl überwintern; für Hund und Katze laut ASPCA giftig.",
+    "en": "Container plant with fragrant flowers and yellow fruit — frost-tender, overwinter bright and cool; toxic to dogs and cats according to the ASPCA."
+  },
+  "uses": [
+    {
+      "form": "raw",
+      "target": [
+        "nutrition",
+        "vitamin_c"
+      ],
+      "internal_external": "internal",
+      "plant_part": "fruit",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Der saure Saft dient als Getränk und Würze; die Frucht enthält nach Wikipedia etwa 51 mg, nach PFAF etwa 52 mg Vitamin C je 100 g. Der Saft hilft außerdem beim Gelieren von Marmelade.",
+        "en": "The sour juice serves as a drink and seasoning; the fruit contains about 51 mg according to Wikipedia and about 52 mg according to PFAF of vitamin C per 100 g. The juice also helps jam set."
+      },
+      "source_ids": [
+        "src_wp_de_citrus_limon",
+        "src_pfaf_citrus_limon"
+      ]
+    },
+    {
+      "form": "spice",
+      "target": [
+        "nutrition"
+      ],
+      "internal_external": "internal",
+      "plant_part": "fruit",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Die abgeriebene Schale (nur von unbehandelten Früchten) aromatisiert Speisen und Gebäck; getrocknete Schale würzt Kuchen. Die Schale enthält ätherisches Öl mit hohem Limonenanteil.",
+        "en": "Grated zest (only from untreated fruit) flavours food and baking; dried rind flavours cakes. The peel contains essential oil with a high limonene share."
+      },
+      "source_ids": [
+        "src_wp_de_citrus_limon",
+        "src_pfaf_citrus_limon"
+      ]
+    },
+    {
+      "form": "essential_oil",
+      "target": [
+        "ornamental"
+      ],
+      "internal_external": "external",
+      "plant_part": "fruit",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Das Schalenöl wird als Aroma und in der Parfümerie verwendet. Vorsicht: Der Inhaltsstoff Bergapten kann die Haut lichtempfindlich machen und bei Einzelnen Hautreizungen auslösen (PFAF).",
+        "en": "The peel oil is used as flavouring and in perfumery. Caution: the constituent bergapten can make skin sensitive to light and may cause skin irritation in some people (PFAF)."
+      },
+      "source_ids": [
+        "src_pfaf_citrus_limon"
+      ]
+    },
+    {
+      "form": "gargle",
+      "target": [
+        "throat"
+      ],
+      "internal_external": "external",
+      "plant_part": "fruit",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Volkskundlich wurde verdünnter Zitronensaft als Gurgelmittel bei Halsschmerzen verwendet (adstringierend, laut PFAF). Ein Wirksamkeitsnachweis liegt nicht vor.",
+        "en": "In folk tradition diluted lemon juice was used as a gargle for sore throats (astringent, according to PFAF). There is no proof of efficacy."
+      },
+      "source_ids": [
+        "src_pfaf_citrus_limon"
+      ],
+      "preparation": {
+        "de": "Saft stark verdünnen; Zahnschmelz schonen, danach mit Wasser spülen.",
+        "en": "Dilute the juice well; protect tooth enamel and rinse with water afterwards."
+      }
+    }
+  ],
+  "season": {
+    "active_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "harvest_part": {
+      "de": "Früchte (Reife je nach Sorte und Kultur); Kübel von Mitte Mai bis zum ersten Frost draußen",
+      "en": "fruits (ripening depends on cultivar and culture); container outdoors from mid-May to first frost"
+    }
+  },
+  "safety": {
+    "warnings": {
+      "de": "Laut ASPCA (abgerufen 2026-12-09, Eintrag Lemon, dort als Citrus limonia geführt) für Hunde, Katzen und Pferde GIFTIG (ätherische Öle und Psoralene; Erbrechen, Durchfall, Niedergeschlagenheit, Hautreizung). Das Fruchtfleisch ist zwar essbar, Schalen und übrige Pflanzenteile verursachen die Probleme. Beim Menschen kann das Schalenöl (Bergapten) die Haut lichtempfindlich machen.",
+      "en": "According to the ASPCA (accessed 2026-12-09, entry Lemon, listed there as Citrus limonia) TOXIC to dogs, cats and horses (essential oils and psoralens; vomiting, diarrhoea, depression, skin irritation). The flesh is edible, but peel and other plant parts cause the problems. In people the peel oil (bergapten) can make skin sensitive to light."
+    },
+    "external_only": false,
+    "toxicity_level": "caution",
+    "pet_toxic": true,
+    "pregnancy": {
+      "status": "safe",
+      "note": {
+        "de": "Frucht und Saft in Lebensmittelmengen üblich.",
+        "en": "Fruit and juice in food amounts are usual."
+      }
+    },
+    "lactation": {
+      "status": "safe",
+      "note": {
+        "de": "Frucht und Saft in Lebensmittelmengen üblich.",
+        "en": "Fruit and juice in food amounts are usual."
+      }
+    },
+    "children": {
+      "status": "safe",
+      "note": {
+        "de": "Als Lebensmittel üblich; Schalenöl nicht auf die Haut von Kindern in der Sonne.",
+        "en": "Usual as food; do not apply peel oil to children's skin in the sun."
+      }
+    },
+    "contraindications": [
+      {
+        "de": "Unverdünntes Schalenöl auf der Haut vor Sonnenlicht.",
+        "en": "Undiluted peel oil on skin before sun exposure."
+      }
+    ],
+    "drug_interactions": [],
+    "pet_check": {
+      "source": "aspca",
+      "accessed": "2026-12-09",
+      "match": "genus",
+      "entry": "lemon",
+      "entry_name": "Lemon",
+      "listing": [
+        "toxic_dogs",
+        "toxic_cats"
+      ]
+    }
+  },
+  "classical_quotes": [],
+  "sources": [
+    {
+      "id": "src_wp_de_citrus_limon",
+      "type": "wikipedia",
+      "title": "Zitrone (Wikipedia DE)",
+      "url": "https://de.wikipedia.org/wiki/Zitrone",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_pfaf_citrus_limon",
+      "type": "book",
+      "title": "Plants For A Future - Citrus limon",
+      "url": "https://pfaf.org/user/Plant.aspx?LatinName=Citrus+limon",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_aspca_lemon",
+      "type": "monograph",
+      "title": "ASPCA Animal Poison Control - Lemon (Citrus limonia): Toxic to Dogs, Toxic to Cats, Toxic to Horses",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "image": {
+    "filename": "citrus-limon.webp",
+    "alt": {
+      "de": "Foto von Zitrone (Citrus limon)",
+      "en": "Photo of lemon (Citrus limon)"
+    },
+    "license": "CC BY-SA 4.0",
+    "author": "Kuldeepburjbhalaike",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Five_Lemons_on_lemon_tree,_Burj_Bhalaike.jpg"
+  },
+  "indoor_growing": {
+    "suitable": true,
+    "purpose": [
+      "edible",
+      "ornamental"
+    ],
+    "rooms": [
+      "living_room",
+      "balcony"
+    ],
+    "light": "direct_sun",
+    "water_frequency": "every_few_days",
+    "difficulty": 3,
+    "pet_safe": false,
+    "soil": {
+      "de": "Durchlässige, humose Kübelpflanzenerde (Lehm-Anteil); PFAF empfiehlt gleiche Teile Lehm und Laubhumus, Staunässe vermeiden",
+      "en": "Free-draining, humus-rich container compost with some loam; PFAF suggests equal parts loam and leaf mould, avoid waterlogging"
+    },
+    "pot_size_cm": 30,
+    "tips": {
+      "de": [
+        "Sehr sonnig stellen; im Schatten gedeiht die Zitrone nicht (PFAF).",
+        "Gießen, wenn die Erde fast trocken ist, aber nie ganz austrocknen lassen; keine Staunässe.",
+        "Von Mitte Mai bis zum ersten Frost draußen, danach hell und kühl überwintern (mindestens etwa 4 °C); unter etwa 12,5 °C stellen die Wurzeln die Aufnahme fast ein, Laubfall ist möglich.",
+        "Wurzeln nicht unnötig stören; Haustiere von Blättern und Schalen fernhalten (laut ASPCA giftig)."
+      ],
+      "en": [
+        "Place in a very sunny spot; lemon does not thrive in shade (PFAF).",
+        "Water when the compost is nearly dry, but never let it dry out completely; no waterlogging.",
+        "Outdoors from mid-May until the first frost, then overwinter bright and cool (at least about 4 °C); below about 12.5 °C the roots almost stop taking up water and leaf drop is possible.",
+        "Avoid unnecessary root disturbance; keep pets away from leaves and peel (toxic according to the ASPCA)."
+      ]
+    }
+  },
+  "constituents": [
+    {
+      "name": "Ascorbinsäure (Vitamin C)",
+      "category": "vitamin",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Etwa 51-52 mg je 100 g Frucht.",
+        "en": "About 51-52 mg per 100 g fruit."
+      },
+      "percent_range": "51-52 mg/100 g"
+    },
+    {
+      "name": "Citronensäure",
+      "category": "other",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Hauptsäure der Frucht, etwa 3,5-8 % im Fruchtfleisch (Wikipedia).",
+        "en": "Main acid of the fruit, about 3.5-8% in the flesh (Wikipedia)."
+      },
+      "percent_range": "3,5-8 %"
+    },
+    {
+      "name": "Limonen",
+      "category": "essential_oil",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Hauptbestandteil des Schalenöls, 65-70 % des ätherischen Öls.",
+        "en": "Main component of the peel oil, 65-70% of the essential oil."
+      },
+      "percent_range": "65-70 % des Öls"
+    },
+    {
+      "name": "Citral",
+      "category": "essential_oil",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Etwa 5 % des Zitronenduftes.",
+        "en": "About 5% of the lemon scent."
+      },
+      "percent_range": "ca. 5 %"
+    },
+    {
+      "name": "Flavonoide (Neohesperidin, Naringenin, Rutin)",
+      "category": "flavonoid",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Laut Wikipedia in der Frucht enthalten.",
+        "en": "Listed by Wikipedia for the fruit."
+      }
+    },
+    {
+      "name": "Bergapten (Furocumarin/Psoralen)",
+      "category": "other",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Cumarin der Schale; kann Haut lichtempfindlich machen und ist einer der von der ASPCA genannten Psoralen-Giftstoffe.",
+        "en": "Coumarin of the peel; can make skin light-sensitive and belongs to the psoralens named by the ASPCA as toxic principles."
+      }
+    }
+  ]
+}

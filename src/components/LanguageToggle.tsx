@@ -13,9 +13,6 @@ const STORAGE_KEY = 'donum_dei_lang';
 const LANGS: { code: UiLocale; label: string }[] = [
   { code: 'de', label: 'Deutsch' },
   { code: 'en', label: 'English' },
-  { code: 'fr', label: 'Français' },
-  { code: 'es', label: 'Español' },
-  { code: 'bg', label: 'Български' },
 ];
 
 // Ziel-Link: DE/EN behalten die aktuelle Seite, FR/ES/BG → Startseite.
