@@ -270,8 +270,53 @@
   },
   "companion_planting": {
     "good_partners": [],
-    "bad_partners": [],
-    "source": "Keine Partner-Einträge: Beziehungen müssen beidseitig in den Partnerdateien stehen (Folgeaufgabe, siehe Bericht)"
+    "bad_partners": [
+      "armoracia-rusticana",
+      "brassica-oleracea-botrytis",
+      "brassica-oleracea-capitata-alba",
+      "brassica-oleracea-capitata-rubra",
+      "brassica-oleracea-gemmifera",
+      "brassica-oleracea-gongylodes",
+      "brassica-oleracea-italica",
+      "brassica-oleracea-sabauda"
+    ],
+    "reasons": {
+      "armoracia-rusticana": {
+        "de": "Gemeinsame Kreuzblütler-Probleme: Der Meerrettich-Blattkäfer frisst auch an anderen Kreuzblütlern, Erdflöhe übertragen das Turnip-Mosaik-Virus; die Fachbroschüre rät, als Zwischenfrucht zu Meerrettich keine Kreuzblütler zu bauen (belegt: LWG Bayern 2015; Schluss auf Senf ist sinngemäß).",
+        "en": "Shared crucifer problems: the horseradish leaf beetle also feeds on other crucifers, flea beetles transmit turnip mosaic virus; the trade booklet advises against crucifers as catch crop around horseradish (documented: LWG Bavaria 2015; application to mustard is by analogy)."
+      },
+      "brassica-oleracea-botrytis": {
+        "de": "Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022).",
+        "en": "White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022)."
+      },
+      "brassica-oleracea-capitata-alba": {
+        "de": "Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022).",
+        "en": "White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022)."
+      },
+      "brassica-oleracea-capitata-rubra": {
+        "de": "Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022).",
+        "en": "White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022)."
+      },
+      "brassica-oleracea-gemmifera": {
+        "de": "Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022).",
+        "en": "White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022)."
+      },
+      "brassica-oleracea-gongylodes": {
+        "de": "Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022).",
+        "en": "White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022)."
+      },
+      "brassica-oleracea-italica": {
+        "de": "Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022).",
+        "en": "White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022)."
+      },
+      "brassica-oleracea-sabauda": {
+        "de": "Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022).",
+        "en": "White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022)."
+      }
+    },
+    "notes_de": "brassica-oleracea-botrytis: Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). brassica-oleracea-capitata-alba: Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). brassica-oleracea-capitata-rubra: Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). brassica-oleracea-gemmifera: Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). brassica-oleracea-gongylodes: Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). brassica-oleracea-italica: Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). brassica-oleracea-sabauda: Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). armoracia-rusticana: Gemeinsame Kreuzblütler-Probleme: Der Meerrettich-Blattkäfer frisst auch an anderen Kreuzblütlern, Erdflöhe übertragen das Turnip-Mosaik-Virus; die Fachbroschüre rät, als Zwischenfrucht zu Meerrettich keine Kreuzblütler zu bauen (belegt: LWG Bayern 2015; Schluss auf Senf ist sinngemäß).",
+    "notes_en": "brassica-oleracea-botrytis: White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). brassica-oleracea-capitata-alba: White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). brassica-oleracea-capitata-rubra: White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). brassica-oleracea-gemmifera: White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). brassica-oleracea-gongylodes: White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). brassica-oleracea-italica: White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). brassica-oleracea-sabauda: White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022). armoracia-rusticana: Shared crucifer problems: the horseradish leaf beetle also feeds on other crucifers, flea beetles transmit turnip mosaic virus; the trade booklet advises against crucifers as catch crop around horseradish (documented: LWG Bavaria 2015; application to mustard is by analogy).",
+    "source": "Schlaghecken, DLR Rheinpfalz, Kohlhernie (2004) https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf; Zamani-Noor et al. 2022, IOBC-WPRS Bull. 157:47-50 https://agris.fao.org/search/en/records/67a0a39020478411b025cd23 | Bayerische Projektgruppe Meerrettich/LWG Bayern, Meerrettich-Ratgeber (2015) https://www.lwg.bayern.de/mam/cms06/gartenbau/dateien/2016_g3-10_broschüre_meerrettich_ratgeber.pdf"
   },
   "permaculture_functions": [
     "ground_cover",

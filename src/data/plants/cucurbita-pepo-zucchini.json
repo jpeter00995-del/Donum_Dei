@@ -287,12 +287,17 @@
       "zea-mays"
     ],
     "bad_partners": [
+      "helianthus-tuberosus",
       "solanum-tuberosum"
     ],
     "reasons": {
       "borago-officinalis": {
         "de": "Borretsch lockt Bestäuber zu Zucchini-Blüten — mehr Früchte.",
         "en": "Borage attracts pollinators to zucchini flowers — more fruits."
+      },
+      "helianthus-tuberosus": {
+        "de": "Topinambur: allelopathisch (senkt Keimraten u. a. von Zucchini), beschattet Nachbarkulturen (belegt: InfoFlora 2023).",
+        "en": "Jerusalem artichoke: allelopathic (reduces germination of e.g. courgette), shades neighbouring crops (documented: InfoFlora 2023)."
       },
       "solanum-tuberosum": {
         "de": "Beide stark zehrend — Wasser- und Nährstoff-Konkurrenz.",
@@ -303,9 +308,9 @@
         "en": "Nasturtium deters squash beetles."
       }
     },
-    "notes_de": "tropaeolum-majus: Kapuzinerkresse hält Kürbiskäfer fern. borago-officinalis: Borretsch lockt Bestäuber zu Zucchini-Blüten. solanum-tuberosum: Beide stark zehrend — Konkurrenz.",
-    "notes_en": "tropaeolum-majus: Nasturtium deters squash beetles. borago-officinalis: Borage attracts pollinators to zucchini flowers. solanum-tuberosum: Both heavy feeders — competition.",
-    "source": "Helga und Margarete Langerhorst, Mein gesunder Naturgarten (eigene Kuration) | Klassische Mischkultur-Tradition (Three Sisters, Bauernregel)"
+    "notes_de": "tropaeolum-majus: Kapuzinerkresse hält Kürbiskäfer fern. borago-officinalis: Borretsch lockt Bestäuber zu Zucchini-Blüten. solanum-tuberosum: Beide stark zehrend — Konkurrenz. helianthus-tuberosus: Topinambur: allelopathisch (senkt Keimraten u. a. von Zucchini), beschattet Nachbarkulturen (belegt: InfoFlora 2023).",
+    "notes_en": "tropaeolum-majus: Nasturtium deters squash beetles. borago-officinalis: Borage attracts pollinators to zucchini flowers. solanum-tuberosum: Both heavy feeders — competition. helianthus-tuberosus: Jerusalem artichoke: allelopathic (reduces germination of e.g. courgette), shades neighbouring crops (documented: InfoFlora 2023).",
+    "source": "Helga und Margarete Langerhorst, Mein gesunder Naturgarten (eigene Kuration) | Klassische Mischkultur-Tradition (Three Sisters, Bauernregel) | InfoFlora 2023, Merkblatt Helianthus tuberosus (belegt, Feldstudien dort zitiert) https://www.infoflora.ch/assets/content/documents/neophyten/inva_heli_tub_d.pdf"
   },
   "permaculture_functions": [
     "ground_cover",

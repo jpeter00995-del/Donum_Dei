@@ -271,8 +271,18 @@
   },
   "companion_planting": {
     "good_partners": [],
-    "bad_partners": [],
-    "source": "Keine Partner-Einträge: Beziehungen müssen beidseitig in den Partnerdateien stehen (Folgeaufgabe, siehe Bericht)"
+    "bad_partners": [
+      "sinapis-alba"
+    ],
+    "reasons": {
+      "sinapis-alba": {
+        "de": "Gemeinsame Kreuzblütler-Probleme: Der Meerrettich-Blattkäfer frisst auch an anderen Kreuzblütlern, Erdflöhe übertragen das Turnip-Mosaik-Virus; die Fachbroschüre rät, als Zwischenfrucht zu Meerrettich keine Kreuzblütler zu bauen (belegt: LWG Bayern 2015; Schluss auf Senf ist sinngemäß).",
+        "en": "Shared crucifer problems: the horseradish leaf beetle also feeds on other crucifers, flea beetles transmit turnip mosaic virus; the trade booklet advises against crucifers as catch crop around horseradish (documented: LWG Bavaria 2015; application to mustard is by analogy)."
+      }
+    },
+    "notes_de": "sinapis-alba: Gemeinsame Kreuzblütler-Probleme: Der Meerrettich-Blattkäfer frisst auch an anderen Kreuzblütlern, Erdflöhe übertragen das Turnip-Mosaik-Virus; die Fachbroschüre rät, als Zwischenfrucht zu Meerrettich keine Kreuzblütler zu bauen (belegt: LWG Bayern 2015; Schluss auf Senf ist sinngemäß).",
+    "notes_en": "sinapis-alba: Shared crucifer problems: the horseradish leaf beetle also feeds on other crucifers, flea beetles transmit turnip mosaic virus; the trade booklet advises against crucifers as catch crop around horseradish (documented: LWG Bavaria 2015; application to mustard is by analogy).",
+    "source": "Bayerische Projektgruppe Meerrettich/LWG Bayern, Meerrettich-Ratgeber (2015) https://www.lwg.bayern.de/mam/cms06/gartenbau/dateien/2016_g3-10_broschüre_meerrettich_ratgeber.pdf"
   },
   "permaculture_functions": [
     "pest_repellent",

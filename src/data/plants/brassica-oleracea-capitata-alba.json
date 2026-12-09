@@ -341,6 +341,7 @@
     ],
     "bad_partners": [
       "fragaria-vesca",
+      "sinapis-alba",
       "solanum-lycopersicum"
     ],
     "reasons": {
@@ -356,6 +357,10 @@
         "de": "Rhabarber-Blätter beschatten den Boden, Kohl profitiert von der Feuchte.",
         "en": "Rhubarb leaves shade the soil, cabbage benefits from the retained moisture."
       },
+      "sinapis-alba": {
+        "de": "Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022).",
+        "en": "White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022)."
+      },
       "solanum-lycopersicum": {
         "de": "Tomate und Kohl konkurrieren stark um Stickstoff.",
         "en": "Tomato and cabbage compete heavily for nitrogen."
@@ -365,9 +370,9 @@
         "en": "Spinach roots produce saponins — cabbage grows stronger."
       }
     },
-    "notes_de": "solanum-lycopersicum: Tomate und Kohl konkurrieren stark um Nährstoffe. apium-graveolens: Sellerie hält Kohlweißling fern (klassische DACH-Bauernregel). fragaria-vesca: Kohl und Erdbeere konkurrieren um Nährstoffe und Wasser. rheum-rhabarbarum: Rhabarber-Blätter beschatten den Boden, Kohl profitiert von der Feuchte.",
-    "notes_en": "solanum-lycopersicum: Tomato and cabbage compete heavily for nutrients. apium-graveolens: Celery deters cabbage white butterfly (classic DACH rule). fragaria-vesca: Cabbage and strawberry compete for nutrients and water. rheum-rhabarbarum: Rhubarb leaves shade the soil, cabbage benefits from the retained moisture.",
-    "source": "Gertrud Franck, Gesunder Garten durch Mischkultur (1980, eigene Kuration) | Helga und Margarete Langerhorst, Mein gesunder Naturgarten (eigene Kuration)"
+    "notes_de": "solanum-lycopersicum: Tomate und Kohl konkurrieren stark um Nährstoffe. apium-graveolens: Sellerie hält Kohlweißling fern (klassische DACH-Bauernregel). fragaria-vesca: Kohl und Erdbeere konkurrieren um Nährstoffe und Wasser. rheum-rhabarbarum: Rhabarber-Blätter beschatten den Boden, Kohl profitiert von der Feuchte. sinapis-alba: Gelbsenf ist wie Kohl Wirtspflanze der Kohlhernie (Plasmodiophora brassicae); beide nicht nacheinander oder nebeneinander im selben Boden, sonst kann sich der Erreger halten (belegt: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022).",
+    "notes_en": "solanum-lycopersicum: Tomato and cabbage compete heavily for nutrients. apium-graveolens: Celery deters cabbage white butterfly (classic DACH rule). fragaria-vesca: Cabbage and strawberry compete for nutrients and water. rheum-rhabarbarum: Rhubarb leaves shade the soil, cabbage benefits from the retained moisture. sinapis-alba: White mustard, like cabbage, is a host of clubroot (Plasmodiophora brassicae); avoid growing them next to or after each other in the same soil, or the pathogen can persist (documented: DLR Rheinpfalz 2004; Zamani-Noor et al. 2022).",
+    "source": "Gertrud Franck, Gesunder Garten durch Mischkultur (1980, eigene Kuration) | Helga und Margarete Langerhorst, Mein gesunder Naturgarten (eigene Kuration) | Schlaghecken, DLR Rheinpfalz, Kohlhernie (2004) https://www.gartenakademie.rlp.de/Internet/global/themen.nsf/0/E25577BBDB1120C5C12571DF003E5035/$FILE/Kohlhernie-Gartenakademie.pdf; Zamani-Noor et al. 2022, IOBC-WPRS Bull. 157:47-50 https://agris.fao.org/search/en/records/67a0a39020478411b025cd23"
   },
   "permaculture_functions": [
     "vertical_mid",

@@ -328,8 +328,18 @@
       "fragaria-vesca",
       "raphanus-sativus-sativus"
     ],
-    "bad_partners": [],
-    "source": "Helga und Margarete Langerhorst, Mein gesunder Naturgarten (eigene Kuration)"
+    "bad_partners": [
+      "helianthus-tuberosus"
+    ],
+    "reasons": {
+      "helianthus-tuberosus": {
+        "de": "Topinambur: allelopathisch (senkt Keimraten u. a. von Salat), beschattet Nachbarkulturen und überträgt das Salat-Gelbvirus (belegt: InfoFlora 2023).",
+        "en": "Jerusalem artichoke: allelopathic (reduces germination of e.g. lettuce), shades neighbouring crops and transmits lettuce yellows virus (documented: InfoFlora 2023)."
+      }
+    },
+    "notes_de": "helianthus-tuberosus: Topinambur: allelopathisch (senkt Keimraten u. a. von Salat), beschattet Nachbarkulturen und überträgt das Salat-Gelbvirus (belegt: InfoFlora 2023).",
+    "notes_en": "helianthus-tuberosus: Jerusalem artichoke: allelopathic (reduces germination of e.g. lettuce), shades neighbouring crops and transmits lettuce yellows virus (documented: InfoFlora 2023).",
+    "source": "Helga und Margarete Langerhorst, Mein gesunder Naturgarten (eigene Kuration) | InfoFlora 2023, Merkblatt Helianthus tuberosus (belegt, Feldstudien dort zitiert) https://www.infoflora.ch/assets/content/documents/neophyten/inva_heli_tub_d.pdf"
   },
   "permaculture_functions": [
     "vertical_low",

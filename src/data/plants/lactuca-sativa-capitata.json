@@ -332,6 +332,7 @@
       "spinacia-oleracea"
     ],
     "bad_partners": [
+      "helianthus-tuberosus",
       "petroselinum-crispum",
       "petroselinum-crispum-tuberosum"
     ],
@@ -343,6 +344,10 @@
       "fragaria-vesca": {
         "de": "Salat als Bodendecker zwischen Erdbeer-Reihen.",
         "en": "Lettuce as ground cover between strawberry rows."
+      },
+      "helianthus-tuberosus": {
+        "de": "Topinambur: allelopathisch (senkt Keimraten u. a. von Salat), beschattet Nachbarkulturen und überträgt das Salat-Gelbvirus (belegt: InfoFlora 2023).",
+        "en": "Jerusalem artichoke: allelopathic (reduces germination of e.g. lettuce), shades neighbouring crops and transmits lettuce yellows virus (documented: InfoFlora 2023)."
       },
       "petroselinum-crispum": {
         "de": "Petersilie und Salat hemmen sich (Wurzelausscheidungen).",
@@ -357,9 +362,9 @@
         "en": "Lettuce as ground cover beneath the large rhubarb leaves."
       }
     },
-    "notes_de": "raphanus-sativus-sativus: Klassiker: Radieschen schnellt, Salat langsam — perfekte Reihenkultur. petroselinum-crispum: Petersilie und Salat hemmen sich (Wurzelausscheidungen). allium-schoenoprasum: Schnittlauch lockert Aphiden ab und hält Salat-Schädlinge fern. rheum-rhabarbarum: Salat als Bodendecker unter den großen Rhabarber-Blättern.",
-    "notes_en": "raphanus-sativus-sativus: Classic: radishes are fast, lettuce is slow — perfect row companions. petroselinum-crispum: Parsley and lettuce inhibit each other (root exudates). allium-schoenoprasum: Chives distract aphids and keep lettuce pests away. rheum-rhabarbarum: Lettuce as ground cover beneath the large rhubarb leaves.",
-    "source": "Gertrud Franck, Gesunder Garten durch Mischkultur (1980, eigene Kuration) | Helga und Margarete Langerhorst, Mein gesunder Naturgarten (eigene Kuration)"
+    "notes_de": "raphanus-sativus-sativus: Klassiker: Radieschen schnellt, Salat langsam — perfekte Reihenkultur. petroselinum-crispum: Petersilie und Salat hemmen sich (Wurzelausscheidungen). allium-schoenoprasum: Schnittlauch lockert Aphiden ab und hält Salat-Schädlinge fern. rheum-rhabarbarum: Salat als Bodendecker unter den großen Rhabarber-Blättern. helianthus-tuberosus: Topinambur: allelopathisch (senkt Keimraten u. a. von Salat), beschattet Nachbarkulturen und überträgt das Salat-Gelbvirus (belegt: InfoFlora 2023).",
+    "notes_en": "raphanus-sativus-sativus: Classic: radishes are fast, lettuce is slow — perfect row companions. petroselinum-crispum: Parsley and lettuce inhibit each other (root exudates). allium-schoenoprasum: Chives distract aphids and keep lettuce pests away. rheum-rhabarbarum: Lettuce as ground cover beneath the large rhubarb leaves. helianthus-tuberosus: Jerusalem artichoke: allelopathic (reduces germination of e.g. lettuce), shades neighbouring crops and transmits lettuce yellows virus (documented: InfoFlora 2023).",
+    "source": "Gertrud Franck, Gesunder Garten durch Mischkultur (1980, eigene Kuration) | Helga und Margarete Langerhorst, Mein gesunder Naturgarten (eigene Kuration) | InfoFlora 2023, Merkblatt Helianthus tuberosus (belegt, Feldstudien dort zitiert) https://www.infoflora.ch/assets/content/documents/neophyten/inva_heli_tub_d.pdf"
   },
   "permaculture_functions": [
     "vertical_low",

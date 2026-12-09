@@ -246,8 +246,28 @@
   },
   "companion_planting": {
     "good_partners": [],
-    "bad_partners": [],
-    "source": "Keine Partner-Einträge: Beziehungen müssen beidseitig in den Partnerdateien stehen (Folgeaufgabe, siehe Bericht)"
+    "bad_partners": [
+      "cucurbita-pepo-zucchini",
+      "lactuca-sativa-capitata",
+      "lactuca-sativa-crispa"
+    ],
+    "reasons": {
+      "cucurbita-pepo-zucchini": {
+        "de": "Topinambur: allelopathisch (senkt Keimraten u. a. von Zucchini), beschattet Nachbarkulturen (belegt: InfoFlora 2023).",
+        "en": "Jerusalem artichoke: allelopathic (reduces germination of e.g. courgette), shades neighbouring crops (documented: InfoFlora 2023)."
+      },
+      "lactuca-sativa-capitata": {
+        "de": "Topinambur: allelopathisch (senkt Keimraten u. a. von Salat), beschattet Nachbarkulturen und überträgt das Salat-Gelbvirus (belegt: InfoFlora 2023).",
+        "en": "Jerusalem artichoke: allelopathic (reduces germination of e.g. lettuce), shades neighbouring crops and transmits lettuce yellows virus (documented: InfoFlora 2023)."
+      },
+      "lactuca-sativa-crispa": {
+        "de": "Topinambur: allelopathisch (senkt Keimraten u. a. von Salat), beschattet Nachbarkulturen und überträgt das Salat-Gelbvirus (belegt: InfoFlora 2023).",
+        "en": "Jerusalem artichoke: allelopathic (reduces germination of e.g. lettuce), shades neighbouring crops and transmits lettuce yellows virus (documented: InfoFlora 2023)."
+      }
+    },
+    "notes_de": "lactuca-sativa-capitata: Topinambur: allelopathisch (senkt Keimraten u. a. von Salat), beschattet Nachbarkulturen und überträgt das Salat-Gelbvirus (belegt: InfoFlora 2023). lactuca-sativa-crispa: Topinambur: allelopathisch (senkt Keimraten u. a. von Salat), beschattet Nachbarkulturen und überträgt das Salat-Gelbvirus (belegt: InfoFlora 2023). cucurbita-pepo-zucchini: Topinambur: allelopathisch (senkt Keimraten u. a. von Zucchini), beschattet Nachbarkulturen (belegt: InfoFlora 2023).",
+    "notes_en": "lactuca-sativa-capitata: Jerusalem artichoke: allelopathic (reduces germination of e.g. lettuce), shades neighbouring crops and transmits lettuce yellows virus (documented: InfoFlora 2023). lactuca-sativa-crispa: Jerusalem artichoke: allelopathic (reduces germination of e.g. lettuce), shades neighbouring crops and transmits lettuce yellows virus (documented: InfoFlora 2023). cucurbita-pepo-zucchini: Jerusalem artichoke: allelopathic (reduces germination of e.g. courgette), shades neighbouring crops (documented: InfoFlora 2023).",
+    "source": "InfoFlora 2023, Merkblatt Helianthus tuberosus (belegt, Feldstudien dort zitiert) https://www.infoflora.ch/assets/content/documents/neophyten/inva_heli_tub_d.pdf"
   },
   "permaculture_functions": [
     "vertical_high",
