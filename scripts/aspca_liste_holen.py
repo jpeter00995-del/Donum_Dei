@@ -10,6 +10,7 @@
 # Nutzung:
 #   python scripts/aspca_liste_holen.py            (nutzt vorhandenen Cache)
 #   python scripts/aspca_liste_holen.py --neu      (laedt neu vom Server)
+#   python scripts/aspca_liste_holen.py --details  (prueft jede Detailseite, ~10 Min.)
 #
 # Ergebnis: scripts/daten/aspca_liste.json
 
@@ -105,9 +106,40 @@ def liste_holen(param, wert, kennung):
     return alle
 
 
+# Die Filterlisten der ASPCA sind unvollstaendig (2026-12-09 gefunden: Hoya
+# steht dort nur bei "ungiftig Katze", die Detailseite sagt Hund UND Katze).
+# Massgeblich ist deshalb die Detailseite jeder Pflanze.
+FELD = re.compile(r"(Non-Toxicity|Toxicity):\s*</span>(.*?)</div>", re.S)
+
+
+def details_lesen(slug):
+    """Liest die Einstufung von der Detailseite. None bei Fehler."""
+    url = f"{BASIS}/{slug}"
+    try:
+        anfrage = urllib.request.Request(url, headers=KOPF)
+        with urllib.request.urlopen(anfrage, timeout=60) as antwort:
+            html = antwort.read().decode("utf-8", errors="replace")
+    except Exception as fehler:  # Netzfehler -> Filterlisten-Wert behalten
+        print(f"  [FEHLER] {slug}: {fehler}")
+        return None
+    listen = []
+    for art, text in FELD.findall(html):
+        text = saubere(text)
+        vorsilbe = "ungiftig" if art == "Non-Toxicity" else "giftig"
+        wort = "Non-Toxic" if art == "Non-Toxicity" else "Toxic"
+        if f"{wort} to Dogs" in text:
+            listen.append(f"{vorsilbe}_hund")
+        if f"{wort} to Cats" in text:
+            listen.append(f"{vorsilbe}_katze")
+    return listen or None
+
+
 # === 4. HAUPTLAUF ===
 def main():
     neu = "--neu" in sys.argv
+    if "--details" in sys.argv:
+        details_nachziehen()
+        return
     if ZIEL.exists() and not neu:
         daten = json.loads(ZIEL.read_text(encoding="utf-8"))
         print(f"Cache genutzt: {ZIEL} (abgerufen {daten.get('abgerufen')})")
@@ -145,6 +177,25 @@ def main():
     )
     print(f"\nGeschrieben: {ZIEL}")
     print(f"Eintraege gesamt: {len(ergebnis)}")
+    print("Tipp: danach --details laufen lassen (Filterlisten sind unvollstaendig).")
+
+
+def details_nachziehen():
+    """Prueft jeden Eintrag an seiner Detailseite und korrigiert 'listen'."""
+    daten = json.loads(ZIEL.read_text(encoding="utf-8"))
+    geaendert = 0
+    for i, p in enumerate(daten["pflanzen"], 1):
+        listen = details_lesen(p["slug"])
+        if listen is not None and sorted(listen) != sorted(p["listen"]):
+            print(f"  {p['slug']}: {sorted(p['listen'])} -> {sorted(listen)}")
+            p["listen"] = listen
+            geaendert += 1
+        if i % 100 == 0:
+            print(f"  ... {i}/{len(daten['pflanzen'])}")
+        time.sleep(PAUSE_SEK)
+    daten["details_geprueft"] = time.strftime("%Y-%m-%d")
+    ZIEL.write_text(json.dumps(daten, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"\nDetailseiten geprueft: {len(daten['pflanzen'])}, korrigiert: {geaendert}")
 
 
 if __name__ == "__main__":
