@@ -1,0 +1,337 @@
+{
+  "slug": "rubus-idaeus",
+  "names": {
+    "de": "Himbeere",
+    "en": "Raspberry",
+    "latin": "Rubus idaeus"
+  },
+  "family": {
+    "de": "Rosengewächse",
+    "en": "Rose family",
+    "latin": "Rosaceae"
+  },
+  "description": {
+    "de": "Die Himbeere kennt jeder als Sommerfrucht; arzneilich spielt aber das Blatt die Hauptrolle. Der EU-Ausschuss HMPC hat 2014 eine Monographie für Himbeerblätter veröffentlicht, die drei traditionelle Anwendungen nennt: Linderung leichter Krämpfe bei der Menstruation, milde Entzündungen von Mund und Rachen sowie leichten Durchfall. Die Wirkung beruht auf Gerbstoffen (Ellagitannine) und Flavonoiden; belegt ist sie durch langen Gebrauch, nicht durch Studien. Ausdrücklich nicht empfohlen wird die Anwendung in Schwangerschaft und Stillzeit sowie bei unter 18-Jährigen, weil Daten fehlen – auch dann, wenn Himbeerblättertee in der Volksmeinung als Schwangerschaftstee gilt. Die Früchte sind dagegen ein Lebensmittel mit Vitamin C, Anthocyanen, Ellagsäure und Ballaststoffen. Im Garten gedeiht die Sorte als Strauch mit Ausläufern und wird im Sommer oder Herbst geerntet.",
+    "en": "Everyone knows the raspberry as a summer fruit, but medicinally the leaf plays the main role. The EU committee HMPC published a monograph on raspberry leaf in 2014 naming three traditional uses: relief of minor spasm during menstruation, mild inflammation of mouth and throat and mild diarrhoea. The effect rests on tannins (ellagitannins) and flavonoids; it is supported by long use, not by studies. Use in pregnancy and breastfeeding and under 18 is explicitly not recommended because data are lacking – even though raspberry leaf tea is held by popular belief to be a pregnancy tea. The fruits, by contrast, are a food with vitamin C, anthocyanins, ellagic acid and fibre. In the garden the plant thrives as a shrub with runners and is harvested in summer or autumn."
+  },
+  "teaser": {
+    "de": "Nicht nur Frucht: Himbeerblätter wurden traditionell bei leichten Menstruationskrämpfen, Mund-Rachen-Reizung und mildem Durchfall genutzt.",
+    "en": "Not just a fruit: raspberry leaves were traditionally used for minor menstrual cramps, mouth-throat irritation and mild diarrhoea."
+  },
+  "uses": [
+    {
+      "form": "tea",
+      "target": [
+        "menstrual"
+      ],
+      "internal_external": "internal",
+      "plant_part": "leaf",
+      "evidence_level": "traditional",
+      "preparation": {
+        "amount_dry_g": {
+          "min": 1.5,
+          "max": 2
+        },
+        "water_ml": 150,
+        "steep_min": 10,
+        "doses_per_day": 3,
+        "max_duration_weeks": 2,
+        "instructions": {
+          "de": "Orientierung: 1,5–2 g getrocknete Blätter mit 150 ml kochendem Wasser übergießen, 10 Minuten ziehen lassen, abseihen; 2–3 Tassen täglich. Genaue Angaben der Monographie bzw. Packung beachten.",
+          "en": "Guide: pour 150 ml boiling water over 1.5–2 g dried leaves, steep 10 minutes, strain; 2–3 cups daily. Follow the monograph or package for precise figures."
+        }
+      },
+      "age_restriction": {
+        "min_age": 18,
+        "note": {
+          "de": "Laut EU-Monographie bei unter 18-Jährigen nicht belegt.",
+          "en": "Per the EU monograph not established under 18."
+        }
+      },
+      "description": {
+        "de": "Blättertee bei leichten Menstruationskrämpfen: von der EU-Monographie (2014) als traditionelle Anwendung geführt; belegt durch Gebrauch, nicht durch klinische Studien.",
+        "en": "Leaf tea for minor menstrual cramps: listed by the EU monograph (2014) as traditional use; supported by use, not clinical studies."
+      },
+      "source_ids": [
+        "src_ema_rubi_idaei_folium",
+        "src_wp_de_rubus_idaeus"
+      ]
+    },
+    {
+      "form": "gargle",
+      "target": [
+        "throat"
+      ],
+      "internal_external": "external",
+      "plant_part": "leaf",
+      "evidence_level": "traditional",
+      "preparation": {
+        "amount_dry_g": {
+          "min": 2,
+          "max": 2
+        },
+        "water_ml": 150,
+        "steep_min": 10,
+        "max_duration_weeks": 1,
+        "instructions": {
+          "de": "Blätter-Aufguss (2 g auf 150 ml) 10 Minuten ziehen lassen, abseihen, lauwarm gurgeln und ausspucken. Mehrmals täglich, höchstens 1 Woche.",
+          "en": "Steep leaf infusion (2 g per 150 ml) 10 minutes, strain, gargle lukewarm and spit out. Several times daily, 1 week at most."
+        }
+      },
+      "description": {
+        "de": "Mund- und Rachenspülung bei milden Entzündungen: Die Gerbstoffe wirken zusammenziehend; von der EU-Monographie als traditioneller Gebrauch aufgeführt.",
+        "en": "Mouth and throat rinse for mild inflammation: the tannins act astringently; listed by the EU monograph as traditional use."
+      },
+      "source_ids": [
+        "src_ema_rubi_idaei_folium",
+        "src_wp_en_rubus_idaeus"
+      ]
+    },
+    {
+      "form": "tea",
+      "target": [
+        "digestion"
+      ],
+      "internal_external": "internal",
+      "plant_part": "leaf",
+      "evidence_level": "traditional",
+      "description": {
+        "de": "Blättertee bei leichtem Durchfall: traditionelle Anwendung laut EU-Monographie; die Gerbstoffe wirken zusammenziehend. Bei Fieber oder Durchfall über 2 Tage ärztlich abklären.",
+        "en": "Leaf tea for mild diarrhoea: traditional use per the EU monograph; the tannins act astringently. See a doctor with fever or diarrhoea over 2 days."
+      },
+      "source_ids": [
+        "src_ema_rubi_idaei_folium",
+        "src_wp_de_rubus_idaeus"
+      ]
+    },
+    {
+      "form": "raw",
+      "target": [
+        "nutrition"
+      ],
+      "internal_external": "internal",
+      "plant_part": "fruit",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Frische Früchte als Obst: Vitamin C, Anthocyane, Ellagsäure und Ballaststoffe. Kein arzneilicher Nutzen im engeren Sinn; Fruchtzucker und Fruchtsäuren können empfindliche Mägen reizen.",
+        "en": "Fresh fruit as food: vitamin C, anthocyanins, ellagic acid and fibre. No medicinal benefit in the strict sense; fructose and fruit acids can irritate sensitive stomachs."
+      },
+      "source_ids": [
+        "src_wp_en_rubus_idaeus",
+        "src_pfaf_rubus_idaeus"
+      ]
+    }
+  ],
+  "season": {
+    "active_months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "harvest_part": {
+      "de": "junge Blätter (Mai–Juli), Früchte (Juli–August)",
+      "en": "young leaves (May–July), fruit (July–August)"
+    }
+  },
+  "safety": {
+    "warnings": {
+      "de": "Arzneiliche Anwendung der Blätter in Schwangerschaft und Stillzeit nicht empfohlen (laut EU-Monographie fehlen Daten), auch nicht „zur Geburtsvorbereitung“ ohne Rücksprache mit Hebamme oder Arzt. Gerbstoffe können die Aufnahme von Eisen hemmen: mindestens 2 Stunden Abstand. Bei Durchfall über 2 Tage, Fieber oder Blut im Stuhl: ärztlich abklären. Die Früchte sind als Lebensmittel unbedenklich. Für Haustiere liegt keine ASPCA-Einstufung vor; die Pflanze gilt hier daher nicht als nachweislich ungefährlich. Für die Himbeere (Rubus idaeus) selbst gibt es keinen ASPCA-Eintrag.",
+      "en": "Medicinal use of the leaves in pregnancy and breastfeeding is not recommended (EU monograph: data lacking), also not “to prepare for birth” without consulting a midwife or doctor. Tannins can inhibit iron absorption: keep at least 2 hours apart. See a doctor for diarrhoea over 2 days, fever or blood in stool. The fruits are harmless as food. No ASPCA classification exists for pets, so the plant is not marked as proven safe for animals here. There is no ASPCA entry for raspberry (Rubus idaeus) itself."
+    },
+    "external_only": false,
+    "toxicity_level": "none",
+    "pregnancy": {
+      "status": "caution",
+      "note": {
+        "de": "Laut EU-Monographie mangels Daten nicht empfohlen (arzneiliche Blättertee-Anwendung). Früchte als Obst sind unbedenklich.",
+        "en": "Per the EU monograph not recommended for lack of data (medicinal leaf tea). Fruit as food is harmless."
+      }
+    },
+    "lactation": {
+      "status": "caution",
+      "note": {
+        "de": "Laut EU-Monographie mangels Daten nicht empfohlen.",
+        "en": "Per the EU monograph not recommended for lack of data."
+      }
+    },
+    "children": {
+      "status": "caution",
+      "note": {
+        "de": "Arzneiliche Anwendung unter 18 Jahren nicht belegt.",
+        "en": "Medicinal use under 18 not established."
+      }
+    },
+    "drug_interactions": [
+      {
+        "drug_class": "Eisenpräparate",
+        "mechanism": {
+          "de": "Gerbstoffe bilden mit Eisen schwerlösliche Komplexe und können die Aufnahme verringern. Mindestens 2 Stunden Abstand.",
+          "en": "Tannins form poorly soluble complexes with iron and can reduce absorption. Keep at least 2 hours apart."
+        },
+        "severity": "caution"
+      }
+    ],
+    "contraindications": [
+      {
+        "de": "Überempfindlichkeit gegen Rosengewächse (Rosaceae).",
+        "en": "Hypersensitivity to Rosaceae."
+      },
+      {
+        "de": "Schwangerschaft und Stillzeit (arzneiliche Blätteranwendung, mangels Daten).",
+        "en": "Pregnancy and breastfeeding (medicinal leaf use, lack of data)."
+      }
+    ],
+    "max_continuous_use_weeks": 2
+  },
+  "classical_quotes": [],
+  "sources": [
+    {
+      "id": "src_ema_rubi_idaei_folium",
+      "type": "monograph",
+      "title": "EMA — Community herbal monograph on Rubus idaeus L., folium (Rubi idaei folium, 2014)",
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/rubi-idaei-folium",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_wp_de_rubus_idaeus",
+      "type": "wikipedia",
+      "title": "Himbeere (Wikipedia DE)",
+      "url": "https://de.wikipedia.org/wiki/Himbeere",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_wp_en_rubus_idaeus",
+      "type": "wikipedia",
+      "title": "Raspberry (Wikipedia EN)",
+      "url": "https://en.wikipedia.org/wiki/Raspberry",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_pfaf_rubus_idaeus",
+      "type": "book",
+      "title": "Plants For A Future — Rubus idaeus",
+      "url": "https://www.pfaf.org/user/Plant.aspx?LatinName=Rubus+idaeus",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "image": {
+    "filename": "rubus-idaeus.webp",
+    "alt": {
+      "de": "Himbeere (Rubus idaeus) mit gefiederten Blättern und reifenden roten Früchten",
+      "en": "Raspberry (Rubus idaeus) with pinnate leaves and ripening red fruit"
+    },
+    "license": "CC0",
+    "author": "AnRo0002",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20130710Rubus_idaeus1.jpg"
+  },
+  "constituents": [
+    {
+      "name": "Ellagitannine (Sanguiin H-6, Lambertianin C)",
+      "category": "tannin",
+      "plant_part": "leaf",
+      "note": {
+        "de": "Hauptgerbstoffe der Blätter und Früchte; zusammenziehend, für die Anwendung bei Durchfall und Mund-Rachen-Reizung verantwortlich gemacht.",
+        "en": "Main tannins of leaves and fruit; astringent, held responsible for use in diarrhoea and mouth-throat irritation."
+      }
+    },
+    {
+      "name": "Flavonoide (Quercetin-, Kämpferol-Glykoside)",
+      "category": "flavonoid",
+      "plant_part": "leaf",
+      "note": {
+        "de": "Begleitstoffe mit antioxidativer Wirkung in Blättern.",
+        "en": "Accompanying compounds with antioxidant action in leaves."
+      }
+    },
+    {
+      "name": "Anthocyane (Cyanidin-Glykoside)",
+      "category": "glycoside",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Rote Farbstoffe der Früchte; antioxidativ im Labor.",
+        "en": "Red pigments of the fruit; antioxidant in the lab."
+      }
+    },
+    {
+      "name": "Vitamin C",
+      "category": "vitamin",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Früchte liefern nennenswerte Mengen; wird beim Trocknen und Kochen weitgehend abgebaut.",
+        "en": "Fruit supplies notable amounts; largely broken down on drying and cooking."
+      }
+    },
+    {
+      "name": "Ellagsäure",
+      "category": "phenolic_acid",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Aus den Ellagitanninen; antioxidativ im Labor.",
+        "en": "From the ellagitannins; antioxidant in the lab."
+      }
+    },
+    {
+      "name": "Pektin und Ballaststoffe",
+      "category": "polysaccharide",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Fördern die Verdauung; Pektin macht die Früchte gelierfähig.",
+        "en": "Support digestion; pectin makes the fruit gel-capable."
+      }
+    },
+    {
+      "name": "Himbeerketon (Aromastoff)",
+      "category": "other",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Verantwortlich für das typische Aroma; als „Fettverbrenner“ vermarktet, ohne belegte Wirkung beim Menschen.",
+        "en": "Responsible for the typical aroma; marketed as a “fat burner” without proven effect in humans."
+      }
+    }
+  ],
+  "harvest": [
+    {
+      "plant_part": "leaf",
+      "best_months": [
+        5,
+        6,
+        7
+      ],
+      "time_of_day": {
+        "de": "Junge, gesunde Blätter vor oder zur Blüte, an einem trockenen Vormittag nach Abtrocknen des Taus.",
+        "en": "Young, healthy leaves before or at flowering, on a dry morning after dew has dried."
+      },
+      "drying": {
+        "de": "Blätter einzeln oder in kleinen Bündeln luftig und schattig bei höchstens 40 °C trocknen, bis sie rascheln. Oft werden sie vorher leicht angewelkt („fermentiert“) für milderen Geschmack.",
+        "en": "Dry leaves singly or in small bundles airily and shaded at no more than 40 °C until they rustle. Often they are lightly wilted (“fermented”) beforehand for a milder taste."
+      },
+      "storage_months": 12,
+      "storage_condition": {
+        "de": "Luftdicht, dunkel, trocken; innerhalb eines Jahres verbrauchen.",
+        "en": "Airtight, dark, dry; use within a year."
+      }
+    },
+    {
+      "plant_part": "fruit",
+      "best_months": [
+        7,
+        8,
+        9
+      ],
+      "time_of_day": {
+        "de": "Vollreif an einem trockenen Tag; nicht waschen, bis kurz vor Verwendung.",
+        "en": "Fully ripe on a dry day; do not wash until shortly before use."
+      },
+      "drying": {
+        "de": "Zum Einfrieren einzeln auf einem Blech vorfrieren; zum Trocknen bei 50–55 °C im Dörrgerät.",
+        "en": "To freeze, pre-freeze individually on a tray; to dry, use a dehydrator at 50–55 °C."
+      },
+      "storage_months": 12,
+      "storage_condition": {
+        "de": "Tiefgefroren oder getrocknet luftdicht und dunkel.",
+        "en": "Frozen or dried, airtight and dark."
+      }
+    }
+  ]
+}

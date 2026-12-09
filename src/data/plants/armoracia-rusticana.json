@@ -1,0 +1,312 @@
+{
+  "slug": "armoracia-rusticana",
+  "kingdom": "plant",
+  "names": {
+    "de": "Meerrettich",
+    "en": "Horseradish",
+    "latin": "Armoracia rusticana"
+  },
+  "family": {
+    "de": "Kreuzblütengewächse",
+    "en": "Cabbage family",
+    "latin": "Brassicaceae"
+  },
+  "teaser": {
+    "de": "Ausdauernde Wurzelstaude, deren geriebene Wurzel erst beim Zerkleinern scharf wird. Würze zu Fleisch und Fisch; die Senföle sind in Maßen auch ein traditionelles Mittel bei Atemwegskatarrh.",
+    "en": "Perennial root plant whose grated root turns pungent only on crushing. A condiment for meat and fish; in moderation the mustard oils are also a traditional remedy for airway catarrh."
+  },
+  "description": {
+    "de": "Meerrettich (in Süddeutschland und Österreich Kren) ist eine ausdauernde Staude mit großen, länglichen, gekerbten Blättern und einer tief reichenden, fleischigen weißen Wurzel. Er wird 50 bis 120 Zentimeter hoch und blüht im Frühsommer in weißen Rispen, bildet aber kaum keimfähige Samen; vermehrt wird er über Wurzelstücke (Fechser). Die Wurzel ist zunächst nahezu geruchlos. Erst beim Zerreiben oder Schneiden spaltet das Enzym Myrosinase die Glucosinolate Sinigrin und Gluconasturtiin zu flüchtigen Senfölen, die in Augen und Nase brennen. Wer die Schärfe erhalten will, sollte die Wurzel erst kurz vor dem Servieren reiben und mit etwas Essig stabilisieren; Hitze zerstört den Stoff. Die Pflanze gedeiht auf tiefgründigem, lockerem Boden und wuchert bei Wurzelresten im Beet leicht. Die Kommission E erkannte die Wurzel für Atemwegs- und Harnwegsinfekte an; die Darreichung als standardisierte Präparate ist wegen des geringen Spielraums angeraten.",
+    "en": "Horseradish is a perennial with large, elongated, serrated leaves and a deep, fleshy white root. It grows 50 to 120 centimetres tall and flowers in early summer in white panicles but hardly forms viable seed; it is propagated by root cuttings. The root is almost odourless at first. Only when grated or cut does the enzyme myrosinase split the glucosinolates sinigrin and gluconasturtiin into volatile mustard oils, which burn in eyes and nose. To keep the pungency, grate the root just before serving and stabilise it with a little vinegar; heat destroys the compound. The plant thrives in deep, loose soil and spreads easily from root remnants left in the bed. The German Commission E approved the root for airway and urinary tract complaints; standardised preparations are advised because the margin is narrow."
+  },
+  "uses": [
+    {
+      "form": "spice",
+      "target": [
+        "seasoning",
+        "condiment"
+      ],
+      "internal_external": "internal",
+      "plant_part": "root",
+      "evidence_level": "traditional",
+      "source_ids": [
+        "wiki_en",
+        "wiki_de"
+      ],
+      "description": {
+        "de": "Frisch geriebener Meerrettich ist Beilage zu gekochtem Rindfleisch, Räucherfisch, Wurst, Roter Bete und ein Bestandteil von Cocktailsoße. Die Schärfe verfliegt rasch; deshalb erst kurz vor dem Essen reiben.",
+        "en": "Freshly grated horseradish accompanies boiled beef, smoked fish, sausage and beetroot and is an ingredient of cocktail sauce. The pungency fades quickly, so grate shortly before eating."
+      }
+    },
+    {
+      "form": "raw",
+      "target": [
+        "airway catarrh",
+        "urinary tract infections"
+      ],
+      "internal_external": "internal",
+      "plant_part": "root",
+      "evidence_level": "commission_e",
+      "source_ids": [
+        "altmeyers"
+      ],
+      "description": {
+        "de": "Die Kommission E nennt die Wurzel innerlich bei Katarrhen der Atemwege und bei Harnwegsinfekten (bis etwa 20 g frische Wurzel pro Tag). Wegen des schmalen therapeutischen Bereichs werden standardisierte Extrakte statt selbst geriebener Wurzel empfohlen. Eine Infektion gehört in ärztliche Hand.",
+        "en": "The Commission E lists the root internally for airway catarrh and urinary tract infections (up to about 20 g fresh root a day). Because of the narrow therapeutic range, standardised extracts are advised rather than self-grated root. An infection belongs in medical hands."
+      }
+    },
+    {
+      "form": "compress",
+      "target": [
+        "muscle pain",
+        "hyperaemia"
+      ],
+      "internal_external": "external",
+      "plant_part": "root",
+      "evidence_level": "commission_e",
+      "source_ids": [
+        "altmeyers"
+      ],
+      "description": {
+        "de": "Äußerlich dient die zerriebene Wurzel (maximal etwa 2 % Senföl in Zubereitungen) zur Hautreizung bei leichten Muskelschmerzen. Die Auflage reizt Haut und Schleimhaut und darf nur kurz bleiben.",
+        "en": "Externally the grated root (at most about 2 % mustard oil in preparations) is used to irritate the skin for mild muscle pain. The poultice irritates skin and mucosa and may stay on only briefly."
+      }
+    },
+    {
+      "form": "tincture",
+      "target": [
+        "sinusitis (traditional)",
+        "immune (traditional)"
+      ],
+      "internal_external": "internal",
+      "plant_part": "root",
+      "evidence_level": "folk",
+      "source_ids": [
+        "wiki_de"
+      ],
+      "description": {
+        "de": "In der Volksmedizin wird die Wurzel zu Sirup, Auszug oder Meerrettich-Honig verarbeitet, etwa bei Erkältung und Husten. Als Kombination mit Kapuzinerkresse ist ein Fertigarzneimittel verbreitet; die Heimzubereitung ist nicht standardisiert.",
+        "en": "In folk medicine the root is made into syrup, extract or horseradish honey, for example for colds and cough. A combination with nasturtium is a widespread ready-made medicine; the home preparation is not standardised."
+      }
+    }
+  ],
+  "season": {
+    "active_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "harvest_part": {
+      "de": "Wurzel (auch Blätter)",
+      "en": "Root (also leaves)"
+    }
+  },
+  "harvest": [
+    {
+      "plant_part": "root",
+      "best_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "time_of_day": {
+        "de": "Nach dem Absterben des Laubs im Herbst bis zum Frühjahr; die Wurzel verträgt Frost im Boden. Dickere Wurzelstücke ernten, die dünnen (Fechser, etwa bleistiftdick) für die Neupflanzung zurückbehalten.",
+        "en": "After the foliage dies back in autumn until spring; the root tolerates frost in the soil. Harvest the thicker pieces and keep the thin ones (about pencil thickness) for replanting."
+      },
+      "drying": {
+        "de": "Nicht trocknen; frisch, im Kühlen eingeschlagen in feuchtem Sand oder im Kühlschrank lagern. Getrocknet verliert die Wurzel ihre Schärfe.",
+        "en": "Do not dry; keep fresh, stored in damp sand or the fridge. Dried, the root loses its pungency."
+      },
+      "storage_months": 6,
+      "storage_condition": {
+        "de": "Kühl, dunkel, feucht in Sand eingeschlagen oder im Gemüsefach; geriebene Wurzel hält nur Tage, mit Essig einige Wochen.",
+        "en": "Cool, dark, damp in sand or the vegetable drawer; grated root keeps only days, with vinegar some weeks."
+      }
+    }
+  ],
+  "safety": {
+    "external_only": false,
+    "toxicity_level": "caution",
+    "warnings": {
+      "de": "Als Würze in üblichen Mengen unbedenklich. Die Senföle reizen Haut, Augen und Schleimhäute und können Magen und Darm belasten; innerlich nicht bei Magen-Darm-Geschwüren, Nierenentzündung und bei Kindern unter vier Jahren (Kommission E). Als Kreuzblütler enthält Meerrettich Glucosinolate, die in sehr großen Mengen die Schilddrüse beeinflussen können. Haustiere: keine ASPCA-Einstufung für Armoracia rusticana; Tieren keine scharfen Wurzeln geben.",
+      "en": "Harmless as a condiment in usual amounts. The mustard oils irritate skin, eyes and mucous membranes and can strain stomach and gut; internally not with gastrointestinal ulcers, kidney inflammation and in children under four years (Commission E). As a crucifer, horseradish contains glucosinolates, which in very large amounts can affect the thyroid. Pets: no ASPCA classification for Armoracia rusticana; do not give animals pungent roots."
+    },
+    "pregnancy": {
+      "status": "caution",
+      "note": {
+        "de": "Als Würze im Essen üblich. Therapeutische Mengen oder Extrakte sind in der Schwangerschaft nicht ausreichend untersucht und deshalb zu meiden.",
+        "en": "Customary as a condiment in food. Therapeutic amounts or extracts have not been studied enough in pregnancy and are therefore to be avoided."
+      }
+    },
+    "lactation": {
+      "status": "unknown",
+      "note": {
+        "de": "Würzmengen gelten als unbedenklich; zu Extrakten fehlen Daten. Die Senföle können den Milchgeschmack beeinflussen.",
+        "en": "Condiment amounts are considered harmless; data on extracts are lacking. The mustard oils can alter the taste of the milk."
+      }
+    },
+    "children": {
+      "status": "contraindicated",
+      "note": {
+        "de": "Innerliche Anwendung als Arznei bei Kindern unter vier Jahren laut Kommission E gegenangezeigt; als Würzprise bei größeren Kindern unbedenklich.",
+        "en": "Internal use as a medicine is contraindicated in children under four years according to Commission E; harmless as a seasoning in older children."
+      }
+    },
+    "contraindications": [
+      {
+        "de": "Magen- und Darmgeschwüre.",
+        "en": "Gastric and intestinal ulcers."
+      },
+      {
+        "de": "Nierenentzündung (Nephritis).",
+        "en": "Kidney inflammation (nephritis)."
+      },
+      {
+        "de": "Kinder unter vier Jahren: keine innerliche Anwendung als Arznei.",
+        "en": "Children under four years: no internal use as a medicine."
+      }
+    ]
+  },
+  "constituents": [
+    {
+      "name": "Sinigrin (Glucosinolat)",
+      "category": "glycoside",
+      "plant_part": "root",
+      "note": {
+        "de": "Vorstufe von Allylsenföl; wird erst beim Zerkleinern durch Myrosinase gespalten.",
+        "en": "Precursor of allyl mustard oil; split by myrosinase only when crushed."
+      }
+    },
+    {
+      "name": "Gluconasturtiin (Glucosinolat)",
+      "category": "glycoside",
+      "plant_part": "root",
+      "note": {
+        "de": "Liefert Phenylethylsenföl; trägt zur Schärfe bei.",
+        "en": "Yields phenylethyl mustard oil; contributes to the pungency."
+      }
+    },
+    {
+      "name": "Allylisothiocyanat (Senföl, flüchtig)",
+      "category": "essential_oil",
+      "plant_part": "root",
+      "note": {
+        "de": "Entsteht erst nach dem Reiben; verantwortlich für Schärfe und Tränenreiz.",
+        "en": "Forms only after grating; responsible for the pungency and the tearing."
+      }
+    },
+    {
+      "name": "Vitamin C",
+      "category": "vitamin",
+      "plant_part": "root",
+      "note": {
+        "de": "Wurzel enthält viel Vitamin C.",
+        "en": "The root contains a lot of vitamin C."
+      }
+    },
+    {
+      "name": "Asparagin, Glutamin, Arginin (Aminosäuren)",
+      "category": "other",
+      "plant_part": "root"
+    },
+    {
+      "name": "Peroxidase",
+      "category": "other",
+      "plant_part": "root",
+      "note": {
+        "de": "Enzym der Wurzel, das in der Labormedizin als Nachweisenzym dient.",
+        "en": "Root enzyme used as a detection enzyme in laboratory medicine."
+      }
+    }
+  ],
+  "classical_quotes": [],
+  "image": {
+    "filename": "armoracia-rusticana.webp",
+    "alt": {
+      "de": "Blühender Meerrettich (Armoracia rusticana)",
+      "en": "Flowering horseradish (Armoracia rusticana)"
+    },
+    "license": "CC BY-SA 3.0",
+    "author": "Pethan",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Armoracia_rusticana.jpg"
+  },
+  "garden_meta": {
+    "climate_zones": [
+      "4a",
+      "4b",
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sowing_window": {
+      "outdoor_direct": {
+        "start_month": 3,
+        "end_month": 4
+      }
+    },
+    "harvest_window": {
+      "start_month": 10,
+      "end_month": 12
+    },
+    "days_to_harvest": 200,
+    "spacing_cm": 40,
+    "garden_type": [
+      "raised_bed",
+      "field"
+    ],
+    "difficulty": 1
+  },
+  "companion_planting": {
+    "good_partners": [],
+    "bad_partners": [],
+    "source": "Keine Partner-Einträge: Beziehungen müssen beidseitig in den Partnerdateien stehen (Folgeaufgabe, siehe Bericht)"
+  },
+  "permaculture_functions": [
+    "pest_repellent",
+    "dynamic_accumulator",
+    "root_loosener"
+  ],
+  "sources": [
+    {
+      "id": "wiki_en",
+      "type": "wikipedia",
+      "title": "Horseradish — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Horseradish",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "wiki_de",
+      "type": "wikipedia",
+      "title": "Meerrettich — Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Meerrettich",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "altmeyers",
+      "type": "monograph",
+      "title": "Armoraciae rusticanae radix — Altmeyers Enzyklopädie (Kommission-E-Angaben)",
+      "url": "https://www.altmeyers.org/en/naturopathy/armoraciae-rusticanae-radix-143331",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "commons_img",
+      "type": "commons",
+      "title": "File:Armoracia rusticana.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Armoracia_rusticana.jpg",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

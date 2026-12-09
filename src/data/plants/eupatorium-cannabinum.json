@@ -1,0 +1,238 @@
+{
+  "slug": "eupatorium-cannabinum",
+  "names": {
+    "de": "Gewöhnlicher Wasserdost",
+    "en": "Hemp agrimony",
+    "latin": "Eupatorium cannabinum"
+  },
+  "family": {
+    "de": "Korbblütengewächse",
+    "en": "Daisy family",
+    "latin": "Asteraceae"
+  },
+  "description": {
+    "de": "Der Wasserdost wächst an Bachufern, feuchten Waldrändern und Gräben und trägt im Hochsommer rosa Blütenschirme, die Schmetterlinge und Bienen anziehen. In alten Kräuterbüchern wird er bei Husten, Erkältung, Gicht und Rheuma genannt; in der heutigen Pflanzenheilkunde spielt er keine Rolle, nur die Homöopathie nutzt ihn noch. Der Grund ist ernst: Die Pflanze enthält Pyrrolizidinalkaloide, die die Leber schädigen können. Das Bundesinstitut für Risikobewertung fand in einer Kapsel mit Wasserdost den höchsten gemessenen Gehalt dieser Stoffe in Nahrungsergänzungsmitteln. Der Eintrag zeigt deshalb vor allem, was früher gebräuchlich war – eine Empfehlung zur Selbstbehandlung ist er ausdrücklich nicht. Als Wildstaude für den Naturgarten ist der Wasserdost dagegen sehr wertvoll.",
+    "en": "Hemp agrimony grows on stream banks, damp woodland edges and ditches, and in high summer carries pink flower umbels that draw butterflies and bees. Old herbals name it for cough, colds, gout and rheumatism; in modern herbal medicine it plays no role, and only homeopathy still uses it. The reason is serious: the plant contains pyrrolizidine alkaloids, which can damage the liver. The German Federal Institute for Risk Assessment found the highest measured level of these compounds in a supplement capsule containing hemp agrimony. This entry therefore mainly shows what was customary in the past – it is explicitly not a recommendation for self-treatment. As a wild perennial for the nature garden, however, hemp agrimony is very valuable."
+  },
+  "teaser": {
+    "de": "Alte Kräuterbücher kannten ihn bei Husten und Gicht – heute gilt er wegen leberschädigender Alkaloide als nicht zur Selbstanwendung geeignet.",
+    "en": "Old herbals knew it for cough and gout – today it is considered unsuitable for self-treatment because of liver-damaging alkaloids."
+  },
+  "uses": [
+    {
+      "form": "tea",
+      "target": [
+        "respiratory",
+        "immune"
+      ],
+      "internal_external": "internal",
+      "plant_part": "aerial_parts",
+      "evidence_level": "folk",
+      "preparation": {
+        "instructions": {
+          "de": "Keine Zubereitungsanleitung: Die historische Teeanwendung wird wegen der Alkaloide nicht zur Nachahmung empfohlen.",
+          "en": "No preparation instructions: the historical tea use is not recommended for imitation because of the alkaloids."
+        }
+      },
+      "description": {
+        "de": "Historisch als Tee bei Erkältung, Husten und Gicht beschrieben (Kräuterbuch von Fuchs, 16. Jahrhundert). Heute NICHT empfohlen: Pyrrolizidinalkaloide können die Leber schädigen; belastbare Wirksamkeitsstudien fehlen.",
+        "en": "Historically described as a tea for colds, cough and gout (Fuchs' herbal, 16th century). NOT recommended today: pyrrolizidine alkaloids can damage the liver; reliable efficacy studies are lacking."
+      },
+      "source_ids": [
+        "src_pharmazie_2020_kreuterbuch",
+        "src_wp_de_eupatorium_cannabinum"
+      ]
+    },
+    {
+      "form": "tincture",
+      "target": [
+        "immune"
+      ],
+      "internal_external": "internal",
+      "plant_part": "aerial_parts",
+      "evidence_level": "folk",
+      "description": {
+        "de": "In der Homöopathie wird aus dem frischen Kraut eine Urtinktur hergestellt und stark verdünnt angewendet. Das ist eine Frage der homöopathischen Tradition, kein pharmakologisch belegter Nutzen.",
+        "en": "In homeopathy a mother tincture is made from the fresh herb and used in strong dilutions. This is a matter of homeopathic tradition, not a pharmacologically proven benefit."
+      },
+      "source_ids": [
+        "src_wp_de_eupatorium_cannabinum",
+        "src_pfaf_eupatorium_cannabinum"
+      ]
+    }
+  ],
+  "season": {
+    "active_months": [
+      7,
+      8,
+      9
+    ],
+    "harvest_part": {
+      "de": "blühendes Kraut (nur für homöopathische Herstellung)",
+      "en": "flowering herb (for homeopathic preparation only)"
+    }
+  },
+  "safety": {
+    "warnings": {
+      "de": "Enthält Pyrrolizidinalkaloide (leberschädigend, im Tierversuch teils krebserregend). Nicht als Tee, Tinktur oder Nahrungsergänzung selbst herstellen oder einnehmen. Wer bereits Leberprobleme hat, schwanger ist oder stillt, muss den Kontakt strikt meiden. Auch Honig und Pollen aus Beständen mit viel Wasserdost können Spuren enthalten. Bei Verdacht auf Vergiftung (Übelkeit, Bauchschmerzen, Gelbfärbung der Haut): ärztliche Hilfe. Für Haustiere liegt keine ASPCA-Einstufung vor; die Pflanze gilt hier daher nicht als nachweislich ungefährlich. Alkaloidhaltige Pflanzen gelten als Gefahr für Weidetiere und Haustiere – nicht fressen lassen.",
+      "en": "Contains pyrrolizidine alkaloids (liver-damaging, partly carcinogenic in animal tests). Do not prepare or take as tea, tincture or supplement yourself. Anyone with existing liver problems, pregnant or breastfeeding must strictly avoid contact. Honey and pollen from stands with much hemp agrimony may contain traces. If poisoning is suspected (nausea, abdominal pain, yellowing of the skin): seek medical help. No ASPCA classification exists for pets, so the plant is not marked as proven safe for animals here. Alkaloid-containing plants are a hazard for grazing animals and pets – do not let them eat it."
+    },
+    "external_only": false,
+    "toxicity_level": "caution",
+    "pregnancy": {
+      "status": "contraindicated",
+      "note": {
+        "de": "Pyrrolizidinalkaloide: strikt meiden.",
+        "en": "Pyrrolizidine alkaloids: avoid strictly."
+      }
+    },
+    "lactation": {
+      "status": "contraindicated",
+      "note": {
+        "de": "Alkaloide können in die Muttermilch übergehen: meiden.",
+        "en": "Alkaloids can pass into breast milk: avoid."
+      }
+    },
+    "children": {
+      "status": "contraindicated",
+      "note": {
+        "de": "Für Kinder nicht geeignet.",
+        "en": "Not suitable for children."
+      }
+    },
+    "drug_interactions": [],
+    "contraindications": [
+      {
+        "de": "Lebererkrankungen jeder Art.",
+        "en": "Liver disease of any kind."
+      },
+      {
+        "de": "Schwangerschaft und Stillzeit.",
+        "en": "Pregnancy and breastfeeding."
+      },
+      {
+        "de": "Überempfindlichkeit gegen Korbblütler.",
+        "en": "Hypersensitivity to Asteraceae."
+      }
+    ],
+    "max_continuous_use_weeks": 1
+  },
+  "classical_quotes": [],
+  "sources": [
+    {
+      "id": "src_wp_de_eupatorium_cannabinum",
+      "type": "wikipedia",
+      "title": "Gewöhnlicher Wasserdost (Wikipedia DE)",
+      "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnlicher_Wasserdost",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_wp_en_eupatorium_cannabinum",
+      "type": "wikipedia",
+      "title": "Eupatorium cannabinum (Wikipedia EN)",
+      "url": "https://en.wikipedia.org/wiki/Eupatorium_cannabinum",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_pfaf_eupatorium_cannabinum",
+      "type": "book",
+      "title": "Plants For A Future — Eupatorium cannabinum",
+      "url": "https://www.pfaf.org/user/Plant.aspx?LatinName=Eupatorium+cannabinum",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_bfr_pa_supplements",
+      "type": "monograph",
+      "title": "BfR: Hazardous food supplements from natural sources (Pressemitteilung 22/2018, Pyrrolizidinalkaloide in Nahrungsergänzungsmitteln)",
+      "url": "https://mobil.bfr.bund.de/de/presse/presseinformationen/2018/22/hazardous_food_supplements_from_natural_sources-204965.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_pharmazie_2020_kreuterbuch",
+      "type": "monograph",
+      "title": "Pharmazie 2020: Pflanzen in Fuchs' New Kreuterbuch (Übersichtsarbeit, DOI 10.1691/ph.2020.0062)",
+      "url": "https://storage.imrpress.com/IMR/pharmazie/application/10.1691/ph.2020.0062.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "image": {
+    "filename": "eupatorium-cannabinum.webp",
+    "alt": {
+      "de": "Gewöhnlicher Wasserdost (Eupatorium cannabinum) mit rosa Blütenschirmen und gefingerten Blättern",
+      "en": "Hemp agrimony (Eupatorium cannabinum) with pink flower umbels and palmately divided leaves"
+    },
+    "license": "CC0",
+    "author": "Mathias keraudren",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eupatorium_cannabinum_01.jpg"
+  },
+  "constituents": [
+    {
+      "name": "Pyrrolizidinalkaloide (u. a. Lycopsamin, Intermedin)",
+      "category": "alkaloid",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "1,2-ungesättigte Pyrrolizidinalkaloide: leberschädigend und im Tierversuch krebserregend – Hauptgrund gegen die innere Anwendung. Die genaue Zusammensetzung ist nach Herkunft verschieden.",
+        "en": "1,2-unsaturated pyrrolizidine alkaloids: liver-damaging and carcinogenic in animal tests – the main reason against internal use. Exact composition varies by origin."
+      }
+    },
+    {
+      "name": "Sesquiterpenlactone (z. B. Eupatoriopicrin)",
+      "category": "sesquiterpene",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Bitter schmeckende Stoffe der Korbblütler; können Kontaktallergien auslösen.",
+        "en": "Bitter-tasting compounds typical of the daisy family; can cause contact allergy."
+      }
+    },
+    {
+      "name": "Flavonoide",
+      "category": "flavonoid",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Übliche Pflanzenfarbstoffe (u. a. Quercetin- und Kämpferol-Derivate), antioxidativ im Labor.",
+        "en": "Common plant pigments (incl. quercetin and kaempferol derivatives), antioxidant in the lab."
+      }
+    },
+    {
+      "name": "Ätherisches Öl (u. a. Thymohydrochinon-Derivate)",
+      "category": "essential_oil",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Geringe Mengen; verleihen dem Kraut den herb-aromatischen Geruch.",
+        "en": "Small amounts; give the herb its bitter-aromatic scent."
+      }
+    },
+    {
+      "name": "Polysaccharide",
+      "category": "polysaccharide",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Wasserlösliche Zuckerverbindungen, im Labor als immunmodulierend beschrieben; Bedeutung für den Menschen unklar.",
+        "en": "Water-soluble sugar compounds described as immunomodulating in the lab; relevance for humans unclear."
+      }
+    }
+  ],
+  "harvest": [
+    {
+      "plant_part": "aerial_parts",
+      "best_months": [
+        7,
+        8,
+        9
+      ],
+      "time_of_day": {
+        "de": "Während der Blüte, bei trockenem Wetter am Vormittag (nur für Fachleute der Homöopathie-Herstellung).",
+        "en": "During flowering, on dry mornings (only for professionals making homeopathic preparations)."
+      },
+      "drying": {
+        "de": "Keine Selbsttrocknung zur inneren Anwendung empfohlen. Als Insektenpflanze im Garten am Standort belassen.",
+        "en": "No home-drying for internal use recommended. As an insect plant, leave it in place in the garden."
+      },
+      "storage_months": 6,
+      "storage_condition": {
+        "de": "Nicht für den Hausgebrauch gelagert; Reste kompostieren.",
+        "en": "Not stored for household use; compost leftovers."
+      }
+    }
+  ]
+}

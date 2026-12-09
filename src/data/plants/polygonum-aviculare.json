@@ -1,0 +1,291 @@
+{
+  "slug": "polygonum-aviculare",
+  "names": {
+    "de": "Vogelknöterich",
+    "en": "Common knotgrass",
+    "latin": "Polygonum aviculare"
+  },
+  "family": {
+    "de": "Knöterichgewächse",
+    "en": "Knotweed family",
+    "latin": "Polygonaceae"
+  },
+  "description": {
+    "de": "Kaum eine Pflanze erträgt Tritt und Verdichtung so gut wie der Vogelknöterich: Zwischen Pflastersteinen, auf Feldwegen und in Hofeinfahrten bildet er flache, zähe Matten mit winzigen rosa-weißen Blüten. Der HMPC der EU hat 2016 eine Monographie für das Kraut verabschiedet; traditionell werden Erkältungssymptome, leichte Entzündungen von Mund und Rachen und eine Durchspülung der Harnwege genannt – belegt durch langen Gebrauch, nicht durch Studien. Als Tee ist eine Tagesmenge von etwa 4,5 bis 8 g für Erkältungen angegeben, für Kinder unter 12 wird nicht geraten. Im Kraut stecken Flavonoide wie Avicularin, Gerbstoffe und viel lösliche Kieselsäure. Die Samen und jungen Triebe sind essbar, aber wie bei vielen Knöterichgewächsen ist mit Oxalat zu rechnen. Die Durchspülung ersetzt keine Therapie bei Ödemen durch Herz- oder Nierenschwäche.",
+    "en": "Hardly any plant tolerates trampling and compaction as well as common knotgrass: between paving stones, on field tracks and in driveways it forms flat, tough mats with tiny pink-white flowers. The EU's HMPC adopted a monograph for the herb in 2016; traditionally named are cold symptoms, mild inflammation of mouth and throat and flushing of the urinary tract – supported by long use, not by studies. As tea, a daily amount of about 4.5 to 8 g is given for colds; use is not advised for children under 12. The herb contains flavonoids such as avicularin, tannins and plenty of soluble silica. Seeds and young shoots are edible, but as in many knotweeds, oxalate is to be expected. Flushing does not replace therapy for oedema from heart or kidney weakness."
+  },
+  "teaser": {
+    "de": "Der zähe Trittpflanzen-Teppich: traditionell als Tee bei Erkältung und zur Durchspülung der Harnwege.",
+    "en": "The tough trampling-resistant mat: traditionally a tea for colds and for flushing the urinary tract."
+  },
+  "uses": [
+    {
+      "form": "tea",
+      "target": [
+        "respiratory",
+        "immune"
+      ],
+      "internal_external": "internal",
+      "plant_part": "aerial_parts",
+      "evidence_level": "traditional",
+      "preparation": {
+        "amount_dry_g": {
+          "min": 1.5,
+          "max": 2
+        },
+        "water_ml": 150,
+        "steep_min": 10,
+        "doses_per_day": 4,
+        "max_duration_weeks": 1,
+        "instructions": {
+          "de": "Orientierung: 1,5–2 g Kraut mit 150 ml kochendem Wasser übergießen, 10–15 Minuten ziehen lassen, abseihen. 3–4 Tassen täglich. Bei Fieber oder Beschwerden über eine Woche ärztlich abklären.",
+          "en": "Guide: pour 150 ml boiling water over 1.5–2 g herb, steep 10–15 minutes, strain. 3–4 cups daily. See a doctor with fever or complaints lasting over a week."
+        }
+      },
+      "age_restriction": {
+        "min_age": 12,
+        "note": {
+          "de": "Laut EU-Monographie nicht für Kinder unter 12 Jahren empfohlen.",
+          "en": "Per the EU monograph not recommended for children under 12."
+        }
+      },
+      "description": {
+        "de": "Tee bei Erkältungssymptomen: Die EU-Monographie (2016) nennt Symptome der Erkältung als traditionelles Anwendungsgebiet; die Dosisangabe liegt im Bereich von etwa 4,5–8 g Kraut pro Tag.",
+        "en": "Tea for common cold symptoms: the EU monograph (2016) names cold symptoms as a traditional area; the dose range is about 4.5–8 g herb per day."
+      },
+      "source_ids": [
+        "src_ema_polygoni_avicularis_herba",
+        "src_wp_de_polygonum_aviculare"
+      ]
+    },
+    {
+      "form": "gargle",
+      "target": [
+        "throat"
+      ],
+      "internal_external": "external",
+      "plant_part": "aerial_parts",
+      "evidence_level": "traditional",
+      "preparation": {
+        "amount_dry_g": {
+          "min": 2,
+          "max": 2
+        },
+        "water_ml": 150,
+        "steep_min": 10,
+        "max_duration_weeks": 1,
+        "instructions": {
+          "de": "Aufguss (2 g auf 150 ml) wie Tee ziehen lassen, abseihen, lauwarm gurgeln, ausspucken. Mehrmals täglich, höchstens eine Woche.",
+          "en": "Steep an infusion (2 g per 150 ml) like tea, strain, gargle lukewarm, spit out. Several times daily, one week at most."
+        }
+      },
+      "description": {
+        "de": "Mund- und Rachenspülung bei leichten Entzündungen der Schleimhaut: Die Gerbstoffe wirken zusammenziehend. Als traditioneller Gebrauch in der EU-Monographie geführt.",
+        "en": "Mouth and throat rinse for mild mucosal inflammation: the tannins act astringently. Listed as traditional use in the EU monograph."
+      },
+      "source_ids": [
+        "src_ema_polygoni_avicularis_herba",
+        "src_wp_en_polygonum_aviculare"
+      ]
+    },
+    {
+      "form": "tea",
+      "target": [
+        "urinary"
+      ],
+      "internal_external": "internal",
+      "plant_part": "aerial_parts",
+      "evidence_level": "traditional",
+      "description": {
+        "de": "Zur Erhöhung der Harnmenge (Durchspülung der Harnwege): traditionelle Anwendung laut EU-Monographie, verbunden mit reichlich Trinken. Nicht bei Ödemen durch Herz- oder Nierenschwäche.",
+        "en": "To increase urine output (flushing the urinary tract): traditional use per the EU monograph, combined with drinking plenty. Not for oedema from cardiac or renal insufficiency."
+      },
+      "source_ids": [
+        "src_ema_polygoni_avicularis_herba",
+        "src_wp_de_polygonum_aviculare"
+      ]
+    },
+    {
+      "form": "raw",
+      "target": [
+        "nutrition"
+      ],
+      "internal_external": "internal",
+      "plant_part": "seed",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Samen und junge Triebe gelten als essbar (Notnahrung, Wildgemüse). Wegen eines möglichen Oxalat-Gehalts nur in kleinen Mengen.",
+        "en": "Seeds and young shoots are regarded as edible (emergency food, wild vegetable). Because of possible oxalate content only in small amounts."
+      },
+      "source_ids": [
+        "src_pfaf_polygonum_aviculare",
+        "src_wp_en_polygonum_aviculare"
+      ]
+    }
+  ],
+  "season": {
+    "active_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "harvest_part": {
+      "de": "blühendes Kraut",
+      "en": "flowering herb"
+    }
+  },
+  "safety": {
+    "warnings": {
+      "de": "Nicht bei Ödemen durch Herz- oder Nierenschwäche anwenden (Durchspülung nur mit reichlich Flüssigkeit und bei gesunden Nieren). Knöterichgewächse können Oxalat enthalten: bei Neigung zu Nierensteinen nur in Küchenmengen. Bei Fieber, Blut im Urin oder Beschwerden über eine Woche: ärztlich abklären. Nur abseits von Straßen, Hundewiesen und gespritzten Flächen sammeln. Für Haustiere liegt keine ASPCA-Einstufung vor; die Pflanze gilt hier daher nicht als nachweislich ungefährlich.",
+      "en": "Do not use with oedema from cardiac or renal insufficiency (flushing only with plenty of fluid and healthy kidneys). Knotweeds can contain oxalate: with a tendency to kidney stones only in culinary amounts. See a doctor with fever, blood in urine or complaints over a week. Collect only away from roads, dog meadows and sprayed areas. No ASPCA classification exists for pets, so the plant is not marked as proven safe for animals here."
+    },
+    "external_only": false,
+    "toxicity_level": "none",
+    "pregnancy": {
+      "status": "unknown",
+      "note": {
+        "de": "Keine ausreichenden Daten; Anwendung laut EU-Monographie nicht empfohlen.",
+        "en": "Insufficient data; use not recommended per the EU monograph."
+      }
+    },
+    "lactation": {
+      "status": "unknown",
+      "note": {
+        "de": "Keine ausreichenden Daten; nicht empfohlen.",
+        "en": "Insufficient data; not recommended."
+      }
+    },
+    "children": {
+      "status": "contraindicated",
+      "note": {
+        "de": "Arzneiliche Anwendung unter 12 Jahren nicht empfohlen.",
+        "en": "Medicinal use under 12 not recommended."
+      }
+    },
+    "drug_interactions": [],
+    "contraindications": [
+      {
+        "de": "Ödeme infolge eingeschränkter Herz- oder Nierentätigkeit.",
+        "en": "Oedema due to impaired cardiac or renal function."
+      },
+      {
+        "de": "Kinder unter 12 Jahren (arzneiliche Anwendung).",
+        "en": "Children under 12 (medicinal use)."
+      }
+    ],
+    "max_continuous_use_weeks": 1
+  },
+  "classical_quotes": [],
+  "sources": [
+    {
+      "id": "src_ema_polygoni_avicularis_herba",
+      "type": "monograph",
+      "title": "EMA/HMPC/143658/2015 — European Union herbal monograph on Polygonum aviculare L., herba (Opinion of the HMPC, 2016)",
+      "url": "https://www.ema.europa.eu/en/documents/herbal-opinion/opinion-hmpc-european-union-herbal-monograph-polygonum-aviculare-l-herba_en.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_wp_de_polygonum_aviculare",
+      "type": "wikipedia",
+      "title": "Vogelknöterich (Wikipedia DE)",
+      "url": "https://de.wikipedia.org/wiki/Vogelkn%C3%B6terich",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_wp_en_polygonum_aviculare",
+      "type": "wikipedia",
+      "title": "Polygonum aviculare (Wikipedia EN)",
+      "url": "https://en.wikipedia.org/wiki/Polygonum_aviculare",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_pfaf_polygonum_aviculare",
+      "type": "book",
+      "title": "Plants For A Future — Polygonum aviculare",
+      "url": "https://www.pfaf.org/user/Plant.aspx?LatinName=Polygonum+aviculare",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "image": {
+    "filename": "polygonum-aviculare.webp",
+    "alt": {
+      "de": "Vogelknöterich (Polygonum aviculare) als flache Rosette auf kiesigem Boden",
+      "en": "Common knotgrass (Polygonum aviculare) as a flat mat on gravelly ground"
+    },
+    "license": "CC0",
+    "author": "AnRo0002",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20170430Polygonum_aviculare1.jpg"
+  },
+  "constituents": [
+    {
+      "name": "Flavonoide (Avicularin, Quercetin- und Myricetin-Glykoside)",
+      "category": "flavonoid",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Charakteristische Flavonoide des Krauts; im Labor antioxidativ und leicht entzündungshemmend.",
+        "en": "Characteristic flavonoids of the herb; antioxidant and mildly anti-inflammatory in the lab."
+      }
+    },
+    {
+      "name": "Lösliche Kieselsäure (Silicium)",
+      "category": "mineral",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Hoher Siliciumgehalt; früher Grund für den Einsatz als „Kräftigungsmittel“ für Bindegewebe, klinisch nicht belegt.",
+        "en": "High silicon content; formerly the reason for its use as a “strengthener” of connective tissue, clinically unproven."
+      }
+    },
+    {
+      "name": "Gerbstoffe",
+      "category": "tannin",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Verantwortlich für die zusammenziehende Wirkung bei Mund- und Rachenspülungen.",
+        "en": "Responsible for the astringent effect in mouth and throat rinses."
+      }
+    },
+    {
+      "name": "Phenolsäuren (Kaffeesäure, Gallussäure)",
+      "category": "phenolic_acid",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Antioxidative Begleitstoffe.",
+        "en": "Antioxidant accompanying compounds."
+      }
+    },
+    {
+      "name": "Oxalate",
+      "category": "other",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Typisch für Knöterichgewächse; bei Neigung zu Nierensteinen relevant.",
+        "en": "Typical of the knotweed family; relevant with a tendency to kidney stones."
+      }
+    }
+  ],
+  "harvest": [
+    {
+      "plant_part": "aerial_parts",
+      "best_months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "time_of_day": {
+        "de": "Zur Blüte an einem trockenen Vormittag, nur von sauberen Standorten.",
+        "en": "At flowering on a dry morning, only from clean sites."
+      },
+      "drying": {
+        "de": "Triebe abschneiden, grob säubern, in dünner Schicht bei höchstens 40 °C im Schatten trocknen, bis sie brechen.",
+        "en": "Cut shoots, clean roughly, dry in a thin layer at no more than 40 °C in shade until they snap."
+      },
+      "storage_months": 12,
+      "storage_condition": {
+        "de": "Luftdicht und dunkel; innerhalb eines Jahres verbrauchen.",
+        "en": "Airtight and dark; use within a year."
+      }
+    }
+  ]
+}

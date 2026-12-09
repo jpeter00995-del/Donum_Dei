@@ -1,0 +1,303 @@
+{
+  "slug": "vaccinium-vitis-idaea",
+  "names": {
+    "de": "Preiselbeere",
+    "en": "Lingonberry",
+    "latin": "Vaccinium vitis-idaea"
+  },
+  "family": {
+    "de": "Heidekrautgewächse",
+    "en": "Heath family",
+    "latin": "Ericaceae"
+  },
+  "description": {
+    "de": "Die Preiselbeere ist ein immergrüner Zwergstrauch der Nadelwälder, Heiden und Moore des Nordens und der Gebirge; ihre roten, herb-sauren Beeren sind in Skandinavien so selbstverständlich wie die Heidelbeere bei uns. Sie halten sich auch roh lange, weil sie natürliche Benzoesäure enthalten, und gehören als Kompott zu Wild, Fleischgerichten und Pfannkuchen. Die Beeren liefern Vitamin C, Proanthocyanidine und Anthocyane. Die Blätter enthalten, wie die der Bärentraube, Arbutin und wurden volkstümlich als Tee bei Harnwegsbeschwerden genutzt. Eine EU-Monographie gibt es dafür nicht, und der Arbutingehalt der Blätter fällt geringer aus als in der Bärentraube; die Anwendung ist deshalb Volksheilkunde, kein belegtes Arzneimittel. Wegen der Gerbstoffe und des Arbutins sollte der Blättertee nicht dauerhaft getrunken werden.",
+    "en": "Lingonberry is an evergreen dwarf shrub of conifer forests, heaths and bogs of the north and mountains; its red, tart-sour berries are as natural in Scandinavia as the bilberry is for us. They keep well even raw because they contain natural benzoic acid, and as compote go with game, meat dishes and pancakes. The berries supply vitamin C, proanthocyanidins and anthocyanins. The leaves, like those of bearberry, contain arbutin and were used in folk medicine as a tea for urinary complaints. There is no EU monograph for this, and the arbutin content of the leaves is lower than in bearberry; use is therefore folk medicine, not a proven medicine. Because of the tannins and arbutin, the leaf tea should not be drunk permanently."
+  },
+  "teaser": {
+    "de": "Die rote Waldbeere zu Wild und Pfannkuchen: Blätter wurden volkstümlich als Blasentee genutzt, belegt ist das nicht.",
+    "en": "The red forest berry for game and pancakes: the leaves were used in folk medicine as a bladder tea, which is unproven."
+  },
+  "uses": [
+    {
+      "form": "raw",
+      "target": [
+        "nutrition"
+      ],
+      "internal_external": "internal",
+      "plant_part": "fruit",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Frische oder eingekochte Beeren als Obst und Beilage (Preiselbeerkompott): reich an Vitamin C, Proanthocyaniden und Anthocyanen; die Benzoesäure konserviert natürlich.",
+        "en": "Fresh or cooked berries as fruit and side dish (lingonberry compote): rich in vitamin C, proanthocyanidins and anthocyanins; benzoic acid preserves naturally."
+      },
+      "source_ids": [
+        "src_wp_de_vaccinium_vitis_idaea",
+        "src_wp_en_vaccinium_vitis_idaea"
+      ]
+    },
+    {
+      "form": "tea",
+      "target": [
+        "urinary"
+      ],
+      "internal_external": "internal",
+      "plant_part": "leaf",
+      "evidence_level": "folk",
+      "preparation": {
+        "amount_dry_g": {
+          "min": 2,
+          "max": 2
+        },
+        "water_ml": 150,
+        "steep_min": 10,
+        "doses_per_day": 2,
+        "max_duration_weeks": 1,
+        "instructions": {
+          "de": "1 TL (ca. 2 g) zerkleinerte Blätter mit 150 ml kochendem Wasser übergießen, 10 Minuten ziehen lassen, abseihen. 1–2 Tassen täglich, höchstens 1 Woche; Erwachsene.",
+          "en": "Pour 150 ml boiling water over 1 tsp (approx. 2 g) cut leaves, steep 10 minutes, strain. 1–2 cups daily, 1 week at most; adults."
+        }
+      },
+      "age_restriction": {
+        "min_age": 18,
+        "note": {
+          "de": "Nur für Erwachsene (Arbutin).",
+          "en": "Adults only (arbutin)."
+        }
+      },
+      "description": {
+        "de": "Blättertee wird volkstümlich bei Harnwegsbeschwerden getrunken; die Blätter enthalten Arbutin, aber weniger als die Bärentraube. Keine EU-Monographie und keine belastbaren Studien – nur kurzzeitig und nicht bei Fieber oder Blut im Urin.",
+        "en": "Leaf tea is drunk in folk use for urinary complaints; the leaves contain arbutin but less than bearberry. No EU monograph and no reliable studies – only briefly and not with fever or blood in urine."
+      },
+      "source_ids": [
+        "src_wp_de_vaccinium_vitis_idaea",
+        "src_pfaf_vaccinium_vitis_idaea"
+      ]
+    },
+    {
+      "form": "spice",
+      "target": [
+        "nutrition"
+      ],
+      "internal_external": "internal",
+      "plant_part": "fruit",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Kulinarisch: Kompott, Marmelade, Saft und Soße; das herbe Säurearoma passt zu Wild, Fleisch und Käse. Beliebt in Skandinavien und im Alpenraum.",
+        "en": "Culinary: compote, jam, juice and sauce; the tart acid aroma suits game, meat and cheese. Popular in Scandinavia and the Alpine region."
+      },
+      "source_ids": [
+        "src_wp_de_vaccinium_vitis_idaea",
+        "src_pfaf_vaccinium_vitis_idaea"
+      ]
+    }
+  ],
+  "season": {
+    "active_months": [
+      8,
+      9,
+      10
+    ],
+    "harvest_part": {
+      "de": "Früchte (August–Oktober); Blätter bei Bedarf",
+      "en": "fruit (August–October); leaves if needed"
+    }
+  },
+  "safety": {
+    "warnings": {
+      "de": "Beeren als Lebensmittel unbedenklich. Der Blättertee enthält Arbutin und Gerbstoffe: nicht dauerhaft trinken, nicht in der Schwangerschaft und Stillzeit, nicht bei Nierenerkrankungen und nicht für Kinder. Bei Fieber, Blut im Urin, Flankenschmerzen oder Harnwegsbeschwerden über wenige Tage: ärztlich abklären. Gerbstoffe können die Eisenaufnahme verringern. Für Haustiere liegt keine ASPCA-Einstufung vor; die Pflanze gilt hier daher nicht als nachweislich ungefährlich.",
+      "en": "Berries are harmless as food. The leaf tea contains arbutin and tannins: do not drink permanently, not in pregnancy and breastfeeding, not with kidney disease and not for children. See a doctor with fever, blood in urine, flank pain or urinary complaints lasting a few days. Tannins can reduce iron absorption. No ASPCA classification exists for pets, so the plant is not marked as proven safe for animals here."
+    },
+    "external_only": false,
+    "toxicity_level": "none",
+    "pregnancy": {
+      "status": "caution",
+      "note": {
+        "de": "Blättertee nicht empfohlen (Arbutin, keine Daten); Beeren als Obst unbedenklich.",
+        "en": "Leaf tea not recommended (arbutin, no data); berries as fruit are harmless."
+      }
+    },
+    "lactation": {
+      "status": "caution",
+      "note": {
+        "de": "Blättertee nicht empfohlen (keine Daten); Beeren als Obst unbedenklich.",
+        "en": "Leaf tea not recommended (no data); berries as fruit are harmless."
+      }
+    },
+    "children": {
+      "status": "caution",
+      "note": {
+        "de": "Blättertee nicht für Kinder; Beeren als Obst unbedenklich.",
+        "en": "Leaf tea not for children; berries as fruit are harmless."
+      }
+    },
+    "drug_interactions": [
+      {
+        "drug_class": "Eisenpräparate",
+        "mechanism": {
+          "de": "Gerbstoffe können die Eisenaufnahme verringern: 2 Stunden Abstand.",
+          "en": "Tannins can reduce iron absorption: keep 2 hours apart."
+        },
+        "severity": "caution"
+      }
+    ],
+    "contraindications": [
+      {
+        "de": "Nierenerkrankungen (Blättertee).",
+        "en": "Kidney disease (leaf tea)."
+      },
+      {
+        "de": "Schwangerschaft und Stillzeit (Blättertee).",
+        "en": "Pregnancy and breastfeeding (leaf tea)."
+      },
+      {
+        "de": "Überempfindlichkeit gegen Vaccinium-Arten.",
+        "en": "Hypersensitivity to Vaccinium species."
+      }
+    ],
+    "max_continuous_use_weeks": 1
+  },
+  "classical_quotes": [],
+  "sources": [
+    {
+      "id": "src_wp_de_vaccinium_vitis_idaea",
+      "type": "wikipedia",
+      "title": "Preiselbeere (Wikipedia DE)",
+      "url": "https://de.wikipedia.org/wiki/Preiselbeere",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_wp_en_vaccinium_vitis_idaea",
+      "type": "wikipedia",
+      "title": "Vaccinium vitis-idaea (Wikipedia EN)",
+      "url": "https://en.wikipedia.org/wiki/Vaccinium_vitis-idaea",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_pfaf_vaccinium_vitis_idaea",
+      "type": "book",
+      "title": "Plants For A Future — Vaccinium vitis-idaea",
+      "url": "https://www.pfaf.org/user/Plant.aspx?LatinName=Vaccinium+vitis-idaea",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "image": {
+    "filename": "vaccinium-vitis-idaea.webp",
+    "alt": {
+      "de": "Preiselbeere (Vaccinium vitis-idaea) mit kleinen, glänzenden Blättern und roten Beeren",
+      "en": "Lingonberry (Vaccinium vitis-idaea) with small glossy leaves and red berries"
+    },
+    "license": "CC BY-SA 4.0",
+    "author": "Milanaranim",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20220802_122741_Vaccinium_vitis-idaea_L.jpg"
+  },
+  "constituents": [
+    {
+      "name": "Proanthocyanidine (Procyanidine)",
+      "category": "tannin",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Gerbstoffe der Beeren, auch in den Blättern; zusammenziehend. Gegenstand der Forschung zur Hemmung der Bakterienhaftung.",
+        "en": "Tannins of the berries, also in leaves; astringent. Subject of research on inhibiting bacterial adhesion."
+      }
+    },
+    {
+      "name": "Anthocyane (Cyanidin-Glykoside)",
+      "category": "glycoside",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Rote Farbstoffe der Beeren, antioxidativ im Labor.",
+        "en": "Red pigments of the berries, antioxidant in the lab."
+      }
+    },
+    {
+      "name": "Benzoesäure",
+      "category": "phenolic_acid",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Von Natur aus hoch; konserviert die Beeren und macht sie lange haltbar.",
+        "en": "Naturally high; preserves the berries and makes them keep long."
+      }
+    },
+    {
+      "name": "Arbutin",
+      "category": "glycoside",
+      "plant_part": "leaf",
+      "note": {
+        "de": "In den Blättern; geringer als in der Bärentraube; Grundlage der volkstümlichen Blasentee-Anwendung.",
+        "en": "In the leaves; lower than in bearberry; basis of the folk bladder-tea use."
+      }
+    },
+    {
+      "name": "Vitamin C",
+      "category": "vitamin",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Frische Beeren enthalten nennenswerte Mengen; weniger als in Zitrusfrüchten.",
+        "en": "Fresh berries contain notable amounts; less than citrus fruit."
+      }
+    },
+    {
+      "name": "Flavonoide (Quercetin-Glykoside)",
+      "category": "flavonoid",
+      "plant_part": "fruit",
+      "note": {
+        "de": "In Beeren und Blättern; antioxidativ im Labor.",
+        "en": "In berries and leaves; antioxidant in the lab."
+      }
+    },
+    {
+      "name": "Organische Säuren (Zitronen-, Äpfelsäure)",
+      "category": "other",
+      "plant_part": "fruit",
+      "note": {
+        "de": "Verantwortlich für den herb-sauren Geschmack.",
+        "en": "Responsible for the tart-sour taste."
+      }
+    }
+  ],
+  "harvest": [
+    {
+      "plant_part": "fruit",
+      "best_months": [
+        8,
+        9,
+        10
+      ],
+      "time_of_day": {
+        "de": "Vollreife, leuchtend rote Beeren an einem trockenen Tag; nach den ersten Frösten schmecken sie milder.",
+        "en": "Fully ripe, bright red berries on a dry day; after the first frosts they taste milder."
+      },
+      "drying": {
+        "de": "Frisch verwenden, einfrieren, einkochen oder bei 50–55 °C trocknen. Roh sind sie wegen der Benzoesäure sehr lange haltbar.",
+        "en": "Use fresh, freeze, cook down or dry at 50–55 °C. Raw they keep very long because of the benzoic acid."
+      },
+      "storage_months": 12,
+      "storage_condition": {
+        "de": "Kühl und dunkel; eingekocht im Glas, tiefgefroren oder getrocknet luftdicht.",
+        "en": "Cool and dark; cooked down in jars, frozen or dried airtight."
+      }
+    },
+    {
+      "plant_part": "leaf",
+      "best_months": [
+        5,
+        6,
+        9
+      ],
+      "time_of_day": {
+        "de": "Gesunde, ausgewachsene Blätter an trockenen Tagen, nur in Maßen sammeln.",
+        "en": "Healthy, fully grown leaves on dry days, collect only in moderation."
+      },
+      "drying": {
+        "de": "Bei höchstens 40 °C im Schatten trocknen, bis sie brechen.",
+        "en": "Dry at no more than 40 °C in shade until they snap."
+      },
+      "storage_months": 12,
+      "storage_condition": {
+        "de": "Luftdicht, dunkel, trocken.",
+        "en": "Airtight, dark, dry."
+      }
+    }
+  ]
+}

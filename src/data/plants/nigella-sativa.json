@@ -1,0 +1,296 @@
+{
+  "slug": "nigella-sativa",
+  "kingdom": "plant",
+  "names": {
+    "de": "Echter Schwarzkümmel",
+    "en": "Black cumin",
+    "latin": "Nigella sativa"
+  },
+  "family": {
+    "de": "Hahnenfußgewächse",
+    "en": "Buttercup family",
+    "latin": "Ranunculaceae"
+  },
+  "teaser": {
+    "de": "Einjährige Gewürzpflanze mit schwarzen, kantigen Samen, die in Naan, Brot und Currys für ein pfeffrig-herbes Aroma sorgen. Das Samenöl wird als Nahrungsergänzung verkauft, die Studienlage ist dünn.",
+    "en": "Annual spice plant with black, angular seeds that give naan, bread and curries a peppery, bitter note. The seed oil is sold as a supplement, though the evidence is thin."
+  },
+  "description": {
+    "de": "Der Echte Schwarzkümmel ist eine einjährige, 20 bis 30 Zentimeter hohe Pflanze mit fein zerschlitzten Blättern und hell blau-weißen Blüten. Aus ihnen entstehen aufgeblasene, mehrkammerige Kapseln, in denen die schwarzen, kantigen Samen reifen. Sie stammen aus Südwestasien und werden von Nordafrika bis Indien als Gewürz und Heilmittel verwendet. Sie haben nichts mit dem Kümmel (Carum carvi) oder dem Kreuzkümmel (Cuminum cyminum) zu tun, auch wenn der deutsche Name das nahelegt; Verwechslungen sind häufig, auch mit der Zierpflanze Jungfer im Grünen (Nigella damascena). Die Samen enthalten 32 bis 40 Prozent fettes Öl und Aromastoffe, darunter Thymochinon, Carvacrol und Thymol. In der Volksmedizin Afrikas und Asiens ist die Pflanze sehr verbreitet; die Wissenschaft sieht laut Wikipedia keine ausreichenden hochwertigen klinischen Belege dafür, dass Samen oder Öl menschliche Krankheiten behandeln. Als Gewürz gilt Schwarzkümmel in den USA als allgemein als sicher anerkannt (GRAS).",
+    "en": "Black cumin is an annual plant 20 to 30 centimetres tall with finely cut leaves and pale blue-white flowers. They develop into inflated, multi-chambered capsules in which the black, angular seeds ripen. It originates from south-western Asia and is used from North Africa to India as a spice and remedy. It has nothing to do with caraway (Carum carvi) or cumin (Cuminum cyminum), even though the German name suggests it; mix-ups are common, also with the ornamental love-in-a-mist (Nigella damascena). The seeds contain 32 to 40 percent fixed oil and aroma compounds, among them thymoquinone, carvacrol and thymol. The plant is very common in folk medicine in Africa and Asia; according to Wikipedia, science sees insufficient high-quality clinical evidence that the seeds or oil treat human disease. As a spice, black cumin is considered generally recognised as safe (GRAS) in the USA."
+  },
+  "uses": [
+    {
+      "form": "spice",
+      "target": [
+        "seasoning",
+        "baking",
+        "curries"
+      ],
+      "internal_external": "internal",
+      "plant_part": "seed",
+      "evidence_level": "traditional",
+      "source_ids": [
+        "wiki_en",
+        "wiki_de"
+      ],
+      "description": {
+        "de": "Die schwarzen Samen werden über Naan, Fladenbrot und Gebäck gestreut und gehören in die bengalische Fünf-Gewürze-Mischung Panch Phoron, in Currys, Linsengerichte und Gemüsepickles. Kurz in der Pfanne angeröstet entfaltet sich ein pfeffriges, leicht bitteres Aroma.",
+        "en": "The black seeds are sprinkled over naan, flatbread and pastries and belong in the Bengali five-spice mix panch phoron, in curries, lentil dishes and vegetable pickles. Briefly toasted in a pan they develop a peppery, slightly bitter aroma."
+      }
+    },
+    {
+      "form": "raw",
+      "target": [
+        "digestion (traditional)",
+        "breathing (traditional)"
+      ],
+      "internal_external": "internal",
+      "plant_part": "seed",
+      "evidence_level": "traditional",
+      "source_ids": [
+        "wiki_en"
+      ],
+      "description": {
+        "de": "In Westasien beschrieb Avicenna den Samen bei Atemnot; in der Volksmedizin Afrikas und Asiens wird er bei Verdauungsbeschwerden und Atemwegsbeschwerden gebraucht. Überlieferte Erfahrung, kein Wirksamkeitsnachweis.",
+        "en": "In Western Asia Avicenna described the seed for shortness of breath; in African and Asian folk medicine it is used for digestive and airway complaints. Traditional experience, not proof of efficacy."
+      }
+    },
+    {
+      "form": "raw",
+      "target": [
+        "blood pressure (research)",
+        "cholesterol (research)"
+      ],
+      "internal_external": "internal",
+      "plant_part": "seed",
+      "evidence_level": "clinical_trial",
+      "source_ids": [
+        "wiki_en"
+      ],
+      "description": {
+        "de": "Eine Übersichtsarbeit fand schwache Hinweise auf eine kurzzeitige Blutdrucksenkung, eine weitere von 2016 mögliche Senkungen von Gesamtcholesterin, LDL und Triglyceriden. Die Studien sind klein und uneinheitlich; ein gesicherter Nutzen besteht nicht, und die Zufuhr als Öl oder Kapsel ersetzt keine Behandlung.",
+        "en": "One review found weak evidence of a short-term blood pressure reduction, another from 2016 possible reductions in total cholesterol, LDL and triglycerides. The studies are small and inconsistent; no benefit is established, and intake as oil or capsules does not replace treatment."
+      }
+    },
+    {
+      "form": "essential_oil",
+      "target": [
+        "skin care",
+        "massage oil"
+      ],
+      "internal_external": "external",
+      "plant_part": "seed",
+      "evidence_level": "folk",
+      "source_ids": [
+        "wiki_de"
+      ],
+      "description": {
+        "de": "Das kaltgepresste Schwarzkümmelöl wird in der Kosmetik und als Massageöl verwendet. Es kann bei empfindlicher Haut Kontaktallergien auslösen; erst an einer kleinen Stelle testen.",
+        "en": "Cold-pressed black cumin oil is used in cosmetics and as a massage oil. It can trigger contact allergies on sensitive skin; test on a small spot first."
+      }
+    }
+  ],
+  "season": {
+    "active_months": [
+      8,
+      9
+    ],
+    "harvest_part": {
+      "de": "Reife Samen aus den Kapseln",
+      "en": "Ripe seeds from the capsules"
+    }
+  },
+  "harvest": [
+    {
+      "plant_part": "seed",
+      "best_months": [
+        8,
+        9
+      ],
+      "time_of_day": {
+        "de": "Wenn die Kapseln trocken-braun sind und sich an der Spitze öffnen; ganze Pflanzen abschneiden, bevor die Samen herausfallen.",
+        "en": "When the capsules are dry-brown and open at the tip; cut whole plants before the seeds fall out."
+      },
+      "drying": {
+        "de": "Pflanzen kopfüber an einem luftigen, trockenen Ort auf Tuch nachtrocknen; die Samen danach ausklopfen und von Kapselresten sieben.",
+        "en": "Hang the plants upside down in an airy, dry place over a cloth to finish drying; then tap out the seeds and sieve off capsule remains."
+      },
+      "storage_months": 24,
+      "storage_condition": {
+        "de": "Luftdicht, dunkel und trocken; das Aroma hält ganz mehrere Jahre, gemahlen nur wenige Wochen.",
+        "en": "Airtight, dark and dry; the aroma lasts several years whole, only a few weeks ground."
+      }
+    }
+  ],
+  "safety": {
+    "external_only": false,
+    "toxicity_level": "caution",
+    "warnings": {
+      "de": "Als Gewürz in üblichen Mengen unbedenklich. Öl und Kapseln sind nicht standardisiert und nicht ausreichend untersucht; hohe Mengen können Magen-Darm-Beschwerden auslösen. Blutdruck- und blutzuckersenkende Effekte aus Studien können Arzneimittel verstärken, wer solche Medikamente nimmt, sollte vor Präparaten Rücksprache halten. Das Öl kann bei Hautkontakt allergische Reaktionen auslösen. Haustiere: keine ASPCA-Einstufung für Nigella sativa; Tieren keine Gewürze oder Öl geben.",
+      "en": "Harmless as a spice in usual amounts. Oil and capsules are not standardised and not studied enough; high amounts can cause gastrointestinal complaints. Blood-pressure and blood-sugar-lowering effects from studies could strengthen medicines, so anyone taking such drugs should consult a doctor before supplements. The oil can cause allergic reactions on skin contact. Pets: no ASPCA classification for Nigella sativa; do not give animals spices or oil."
+    },
+    "pregnancy": {
+      "status": "caution",
+      "note": {
+        "de": "Als Gewürz im Essen üblich. Öl, Kapseln und Extrakte in der Schwangerschaft nicht untersucht und daher zu meiden.",
+        "en": "Customary as a spice in food. Oil, capsules and extracts are not studied in pregnancy and are therefore to be avoided."
+      }
+    },
+    "lactation": {
+      "status": "unknown",
+      "note": {
+        "de": "Gewürzmengen gelten als unbedenklich; zu Öl und Kapseln fehlen Daten.",
+        "en": "Spice amounts are considered harmless; data on oil and capsules are lacking."
+      }
+    },
+    "children": {
+      "status": "caution",
+      "note": {
+        "de": "Als Gewürz im Essen unbedenklich; Öl und Kapseln sind bei Kindern nicht untersucht.",
+        "en": "Harmless as a spice in food; oil and capsules are not studied in children."
+      }
+    },
+    "drug_interactions": [
+      {
+        "drug_class": "Blutdrucksenker und Antidiabetika",
+        "severity": "monitor",
+        "mechanism": {
+          "de": "In kleinen Studien wurden schwache blutdruck- und blutzuckersenkende Effekte beschrieben; bei gleichzeitiger Einnahme von Präparaten ist eine Verstärkung der Arzneimittelwirkung denkbar. Betrifft Öl und Kapseln, nicht das Würzen.",
+          "en": "Small studies describe weak blood-pressure and blood-sugar-lowering effects; with supplements, a strengthening of the medicine's effect is conceivable. Concerns oil and capsules, not seasoning."
+        },
+        "source_id": "wiki_en"
+      }
+    ],
+    "contraindications": [
+      {
+        "de": "Schwangerschaft: keine Öle, Kapseln oder Extrakte.",
+        "en": "Pregnancy: no oils, capsules or extracts."
+      },
+      {
+        "de": "Allergie gegen Hahnenfußgewächse oder Schwarzkümmelöl.",
+        "en": "Allergy to buttercup family plants or black cumin oil."
+      }
+    ]
+  },
+  "constituents": [
+    {
+      "name": "Fettes Öl (Linol-, Öl- und Palmitinsäure)",
+      "category": "other",
+      "plant_part": "seed",
+      "percent_range": "32–40 %",
+      "note": {
+        "de": "Hauptbestandteil des Samens; Grundlage des Schwarzkümmelöls.",
+        "en": "Main component of the seed; basis of black cumin oil."
+      }
+    },
+    {
+      "name": "Thymochinon",
+      "category": "essential_oil",
+      "plant_part": "seed",
+      "note": {
+        "de": "Wichtigster Aromastoff des ätherischen Öls und meistuntersuchter Inhaltsstoff.",
+        "en": "Main aroma compound of the essential oil and the most studied constituent."
+      }
+    },
+    {
+      "name": "Carvacrol und Thymol",
+      "category": "essential_oil",
+      "plant_part": "seed"
+    },
+    {
+      "name": "Saponine (u. a. α-Hederin)",
+      "category": "saponin",
+      "plant_part": "seed"
+    },
+    {
+      "name": "Alkaloide (Nigellicin, Nigellidin)",
+      "category": "alkaloid",
+      "plant_part": "seed",
+      "note": {
+        "de": "Bittere Begleitstoffe; für die herbe Note mitverantwortlich.",
+        "en": "Bitter accompanying compounds; partly responsible for the tart note."
+      }
+    },
+    {
+      "name": "Proteine und Aminosäuren",
+      "category": "other",
+      "plant_part": "seed"
+    }
+  ],
+  "classical_quotes": [],
+  "image": {
+    "filename": "nigella-sativa.webp",
+    "alt": {
+      "de": "Echter Schwarzkümmel (Nigella sativa), blühend im Botanischen Garten Wien",
+      "en": "Black cumin (Nigella sativa), flowering in the Vienna Botanical Garden"
+    },
+    "license": "CC BY-SA 3.0",
+    "author": "AndreHolz (englische Wikipedia)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nsativa001Wien.jpg"
+  },
+  "garden_meta": {
+    "climate_zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a",
+      "9b"
+    ],
+    "sowing_window": {
+      "outdoor_direct": {
+        "start_month": 4,
+        "end_month": 5
+      }
+    },
+    "harvest_window": {
+      "start_month": 8,
+      "end_month": 9
+    },
+    "days_to_harvest": 130,
+    "spacing_cm": 15,
+    "garden_type": [
+      "balcony",
+      "raised_bed",
+      "field"
+    ],
+    "difficulty": 1
+  },
+  "companion_planting": {
+    "good_partners": [],
+    "bad_partners": [],
+    "source": "Keine Partner-Einträge: Beziehungen müssen beidseitig in den Partnerdateien stehen (Folgeaufgabe, siehe Bericht)"
+  },
+  "permaculture_functions": [
+    "pollinator_attractor",
+    "vertical_low"
+  ],
+  "sources": [
+    {
+      "id": "wiki_en",
+      "type": "wikipedia",
+      "title": "Nigella sativa — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nigella_sativa",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "wiki_de",
+      "type": "wikipedia",
+      "title": "Echter Schwarzkümmel — Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Echter_Schwarzk%C3%BCmmel",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "commons_img",
+      "type": "commons",
+      "title": "File:Nsativa001Wien.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Nsativa001Wien.jpg",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

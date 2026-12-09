@@ -1,0 +1,280 @@
+{
+  "slug": "thymus-serpyllum",
+  "names": {
+    "de": "Sand-Thymian (Quendel)",
+    "en": "Breckland thyme (wild thyme)",
+    "latin": "Thymus serpyllum"
+  },
+  "family": {
+    "de": "Lippenblütengewächse",
+    "en": "Mint family",
+    "latin": "Lamiaceae"
+  },
+  "description": {
+    "de": "Als kriechender, würziger Polsterwuchs überzieht der Sand-Thymian Trockenrasen, Sandheiden und Wegränder; im Volksmund heißt er Quendel. Das Kraut riecht deutlich nach Thymian, ist aber milder. Die Kommission E hat das Quendelkraut für Katarrhe der oberen Atemwege bewertet; üblich ist ein Tee aus etwa 2 g Kraut pro Tasse, eine Tagesmenge von 4 bis 6 g Droge wird genannt. Verantwortlich gemacht werden das ätherische Öl mit Thymol und Carvacrol, dazu Rosmarinsäure und Flavonoide: Sie wirken im Labor krampflösend und keimhemmend. Auch in der Küche taugt der Quendel für Kräuterquark, Wildgerichte und Marinaden. Für das eigentliche Thymian-Arzneikraut (Thymus vulgaris) gibt es eine EU-Monographie des HMPC – für Quendel existiert keine eigene, deshalb sollte man die Werte nicht eins zu eins übertragen. Wer auf Lippenblütler allergisch ist, sollte vorsichtig sein.",
+    "en": "As a creeping, aromatic cushion, breckland thyme covers dry grassland, sandy heaths and path edges; in German it is called Quendel. The herb smells distinctly of thyme but is milder. Commission E assessed wild thyme herb for catarrh of the upper airways; a tea of about 2 g herb per cup is usual, and a daily amount of 4 to 6 g of drug is given. The essential oil with thymol and carvacrol is held responsible, together with rosmarinic acid and flavonoids: in the lab they act antispasmodic and germ-inhibiting. In the kitchen, wild thyme also suits herb quark, game dishes and marinades. For the actual thyme medicinal herb (Thymus vulgaris) there is an EU monograph from the HMPC – none exists for wild thyme, so figures should not be transferred one to one. Anyone allergic to Lamiaceae should be careful."
+  },
+  "teaser": {
+    "de": "Der wilde Verwandte des Gartenthymians: Tee aus Quendelkraut bei Katarrhen der oberen Atemwege, mild-würzig in der Küche.",
+    "en": "The wild cousin of garden thyme: wild thyme tea for upper-airway catarrh, mild and spicy in the kitchen."
+  },
+  "uses": [
+    {
+      "form": "tea",
+      "target": [
+        "respiratory"
+      ],
+      "internal_external": "internal",
+      "plant_part": "aerial_parts",
+      "evidence_level": "commission_e",
+      "preparation": {
+        "amount_dry_g": {
+          "min": 2,
+          "max": 2
+        },
+        "water_ml": 150,
+        "steep_min": 10,
+        "doses_per_day": 3,
+        "max_duration_weeks": 2,
+        "instructions": {
+          "de": "2 g (ca. 2 TL) Kraut mit 150 ml heißem Wasser übergießen, 5–10 Minuten zugedeckt ziehen lassen, abseihen. 2–3 Tassen täglich; die genannte Tagesdosis liegt bei 4–6 g Droge.",
+          "en": "Pour 150 ml hot water over 2 g (approx. 2 tsp) herb, steep covered for 5–10 minutes, strain. 2–3 cups daily; the stated daily dose is 4–6 g drug."
+        }
+      },
+      "age_restriction": {
+        "min_age": 12,
+        "note": {
+          "de": "Für Kinder unter 12 Jahren nur nach ärztlichem Rat (keine eigenen Daten zu Quendel).",
+          "en": "For children under 12 only after medical advice (no specific data for wild thyme)."
+        }
+      },
+      "description": {
+        "de": "Quendeltee bei Katarrhen der oberen Atemwege: Das Kommission-E-Votum (Bundesanzeiger 1987) stützt diese Anwendung; Hustenreiz und Schleim sollen sich lösen.",
+        "en": "Wild thyme tea for catarrh of the upper airways: the Commission E assessment (Federal Gazette 1987) supports this use; irritation and mucus are meant to loosen."
+      },
+      "source_ids": [
+        "src_altmeyers_serpylli_herba",
+        "src_wp_de_thymus_serpyllum"
+      ]
+    },
+    {
+      "form": "inhalation",
+      "target": [
+        "respiratory"
+      ],
+      "internal_external": "external",
+      "plant_part": "aerial_parts",
+      "evidence_level": "folk",
+      "preparation": {
+        "water_ml": 1000,
+        "steep_min": 5,
+        "instructions": {
+          "de": "Eine Handvoll frisches Kraut (oder 2 EL getrocknetes) mit 1 l heißem, nicht mehr kochendem Wasser übergießen, Kopf mit Tuch darüber beugen, 5–10 Minuten vorsichtig einatmen. Nicht bei Asthma-Anfällen und nicht bei Kleinkindern.",
+          "en": "Pour 1 l hot (not boiling) water over a handful of fresh (or 2 tbsp dried) herb, lean over with a towel, inhale gently for 5–10 minutes. Not during asthma attacks and not for small children."
+        }
+      },
+      "description": {
+        "de": "Dampfinhalation mit Quendelkraut: Das ätherische Öl mit Thymol soll die Atemwege angenehm befreien. Volkstümlich, ohne eigene Studien für Quendel.",
+        "en": "Steam inhalation with wild thyme herb: the essential oil with thymol is said to ease the airways. Folk use, without studies of its own for wild thyme."
+      },
+      "source_ids": [
+        "src_pfaf_thymus_serpyllum",
+        "src_wp_de_thymus_serpyllum"
+      ]
+    },
+    {
+      "form": "bath",
+      "target": [
+        "skin",
+        "joints"
+      ],
+      "internal_external": "external",
+      "plant_part": "aerial_parts",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Als Badezusatz oder Einreibung wird Quendel volkstümlich bei rheumatischen Beschwerden und Verstauchungen genannt (Altmeyers Enzyklopädie); die Wirkung ist nicht belegt.",
+        "en": "As bath additive or rub, wild thyme is folk-listed for rheumatic complaints and sprains (Altmeyers Encyclopedia); effect not proven."
+      },
+      "source_ids": [
+        "src_altmeyers_serpylli_herba"
+      ]
+    },
+    {
+      "form": "spice",
+      "target": [
+        "nutrition"
+      ],
+      "internal_external": "internal",
+      "plant_part": "aerial_parts",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Küchengewürz: Quendel schmeckt milder als Gartenthymian und passt zu Kräuterquark, Wild, Pilzen und Marinaden. Blüten sind essbar und ziehen Bienen an.",
+        "en": "Culinary herb: wild thyme tastes milder than garden thyme and suits herb quark, game, mushrooms and marinades. The flowers are edible and attract bees."
+      },
+      "source_ids": [
+        "src_pfaf_thymus_serpyllum",
+        "src_wp_en_thymus_serpyllum"
+      ]
+    }
+  ],
+  "season": {
+    "active_months": [
+      6,
+      7,
+      8
+    ],
+    "harvest_part": {
+      "de": "blühendes Kraut",
+      "en": "flowering herb"
+    }
+  },
+  "safety": {
+    "warnings": {
+      "de": "Bei Allergie gegen Lippenblütler (Thymian, Minze, Oregano, Salbei) nicht anwenden. Ätherisches Öl nie unverdünnt auf Haut oder in die Nase von Kleinkindern. Beschwerden der Atemwege, die länger als eine Woche anhalten oder mit Fieber, Atemnot oder eitrigem Auswurf einhergehen: ärztlich abklären. Reine Küchenmengen sind unbedenklich. Für Haustiere liegt keine ASPCA-Einstufung vor; die Pflanze gilt hier daher nicht als nachweislich ungefährlich. Für den verwandten Echten Thymian (Thymus vulgaris) existiert ein ASPCA-Eintrag, für Sand-Thymian selbst nicht.",
+      "en": "Do not use with allergy to Lamiaceae (thyme, mint, oregano, sage). Never apply undiluted essential oil to skin or to small children's noses. See a doctor if airway complaints last over a week or come with fever, shortness of breath or purulent sputum. Pure culinary amounts are harmless. No ASPCA classification exists for pets, so the plant is not marked as proven safe for animals here. An ASPCA entry exists for the related common thyme (Thymus vulgaris), not for breckland thyme itself."
+    },
+    "external_only": false,
+    "toxicity_level": "none",
+    "pregnancy": {
+      "status": "caution",
+      "note": {
+        "de": "Küchenmengen unbedenklich; arzneiliche Teemengen nur nach Rücksprache mangels Daten.",
+        "en": "Culinary amounts are fine; medicinal tea amounts only after consultation, for lack of data."
+      }
+    },
+    "lactation": {
+      "status": "unknown",
+      "note": {
+        "de": "Keine systematischen Daten; Küchenmengen unbedenklich.",
+        "en": "No systematic data; culinary amounts are fine."
+      }
+    },
+    "children": {
+      "status": "caution",
+      "note": {
+        "de": "Arzneiliche Anwendung unter 12 Jahren nur nach ärztlichem Rat.",
+        "en": "Medicinal use under 12 only after medical advice."
+      }
+    },
+    "drug_interactions": [],
+    "contraindications": [
+      {
+        "de": "Überempfindlichkeit gegen Lippenblütler (Lamiaceae).",
+        "en": "Hypersensitivity to Lamiaceae."
+      }
+    ],
+    "max_continuous_use_weeks": 2
+  },
+  "classical_quotes": [],
+  "sources": [
+    {
+      "id": "src_altmeyers_serpylli_herba",
+      "type": "book",
+      "title": "Altmeyers Enzyklopädie — Serpylli herba (Quendelkraut; mit Verweis auf Kommission E, BAnz 193, 15.10.1987)",
+      "url": "https://www.altmeyers.org/de/naturheilkunde/serpylli-herba-23812",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_wp_de_thymus_serpyllum",
+      "type": "wikipedia",
+      "title": "Sand-Thymian (Wikipedia DE)",
+      "url": "https://de.wikipedia.org/wiki/Sand-Thymian",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_wp_en_thymus_serpyllum",
+      "type": "wikipedia",
+      "title": "Thymus serpyllum (Wikipedia EN)",
+      "url": "https://en.wikipedia.org/wiki/Thymus_serpyllum",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_pfaf_thymus_serpyllum",
+      "type": "book",
+      "title": "Plants For A Future — Thymus serpyllum",
+      "url": "https://www.pfaf.org/user/Plant.aspx?LatinName=Thymus+serpyllum",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "image": {
+    "filename": "thymus-serpyllum.webp",
+    "alt": {
+      "de": "Sand-Thymian (Thymus serpyllum) mit rosa Blütenquirlen an einem sonnigen Wegrand",
+      "en": "Breckland thyme (Thymus serpyllum) with pink flower whorls on a sunny path edge"
+    },
+    "license": "CC0",
+    "author": "AnRo0002",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20180505Thymus_serpyllum1.jpg"
+  },
+  "constituents": [
+    {
+      "name": "Ätherisches Öl (Thymol, Carvacrol, p-Cymen, Linalool, Geraniol)",
+      "category": "essential_oil",
+      "percent_range": "0,1–0,6 %",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Hauptwirkstoffe; die Zusammensetzung variiert stark nach Chemotyp und Standort (Thymol- oder Linalool-Typen).",
+        "en": "Main active compounds; composition varies strongly with chemotype and site (thymol or linalool types)."
+      }
+    },
+    {
+      "name": "Rosmarinsäure",
+      "category": "phenolic_acid",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Antioxidative Phenolsäure, typisch für Lippenblütler.",
+        "en": "Antioxidant phenolic acid typical of the mint family."
+      }
+    },
+    {
+      "name": "Flavonoide (Luteolin-, Apigenin-Glykoside)",
+      "category": "flavonoid",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Tragen zur krampflösenden Wirkung bei, im Labor antioxidativ.",
+        "en": "Contribute to the antispasmodic action, antioxidant in the lab."
+      }
+    },
+    {
+      "name": "Lamiaceen-Gerbstoffe",
+      "category": "tannin",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Leicht zusammenziehend; geben dem Tee den herben Geschmack.",
+        "en": "Mildly astringent; give the tea its dry taste."
+      }
+    },
+    {
+      "name": "Triterpensäuren (Ursolsäure, Oleanolsäure)",
+      "category": "other",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Auch in anderen Lippenblütlern; Laborbefunde zu entzündungshemmender Wirkung.",
+        "en": "Also in other mint-family plants; lab findings of anti-inflammatory activity."
+      }
+    }
+  ],
+  "harvest": [
+    {
+      "plant_part": "aerial_parts",
+      "best_months": [
+        6,
+        7,
+        8
+      ],
+      "time_of_day": {
+        "de": "Zur Vollblüte an einem trockenen, sonnigen Vormittag nach Abtrocknen des Taus – dann ist der Ölgehalt am höchsten.",
+        "en": "At full bloom on a dry, sunny morning after dew has dried – oil content is then highest."
+      },
+      "drying": {
+        "de": "Blühende Triebe handlang schneiden, in kleinen Bündeln luftig und schattig bei höchstens 35 °C trocknen, bis sie rascheln. Blätter und Blüten abstreifen.",
+        "en": "Cut flowering shoots hand-long, dry in small bundles airily and shaded at no more than 35 °C until they rustle. Strip leaves and flowers."
+      },
+      "storage_months": 12,
+      "storage_condition": {
+        "de": "Luftdicht, dunkel und trocken; innerhalb eines Jahres verbrauchen.",
+        "en": "Airtight, dark and dry; use within a year."
+      }
+    }
+  ]
+}

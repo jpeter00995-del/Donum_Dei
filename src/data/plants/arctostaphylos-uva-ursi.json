@@ -1,0 +1,301 @@
+{
+  "slug": "arctostaphylos-uva-ursi",
+  "names": {
+    "de": "Echte Bärentraube",
+    "en": "Bearberry",
+    "latin": "Arctostaphylos uva-ursi"
+  },
+  "family": {
+    "de": "Heidekrautgewächse",
+    "en": "Heath family",
+    "latin": "Ericaceae"
+  },
+  "description": {
+    "de": "Die Echte Bärentraube ist ein immergrüner Zwergstrauch, der auf kargen Heiden, Felsen und in Kiefernwäldern flache Teppiche bildet. Ihre ledrigen, derben Blätter enthalten Arbutin – einen Stoff, den der Körper in Hydrochinon umwandelt, das in den Harnwegen keimhemmend wirkt. Der HMPC der EU führt Bärentraubenblätter als traditionelles Mittel gegen die Beschwerden leichter, wiederkehrender Infekte der unteren Harnwege – ausschließlich bei erwachsenen Frauen, nicht länger als eine Woche; wenn die Beschwerden nach vier Tagen nicht nachlassen oder sich verschlimmern, ist ärztliche Hilfe nötig. Nierenerkrankungen sind eine Gegenanzeige, in der Schwangerschaft wird abgeraten, weil Arbutin in Tierstudien Mutter und Fötus belastete. Der Tee wird häufig als Kaltauszug zubereitet, damit weniger Gerbstoffe in den Aufguss gehen und der Magen weniger gereizt wird. Der Harn kann sich dabei grünlich-braun verfärben – das ist harmlos.",
+    "en": "Bearberry is an evergreen dwarf shrub forming flat carpets on poor heaths, rocks and in pine woods. Its leathery, tough leaves contain arbutin – a compound the body converts to hydroquinone, which acts germ-inhibiting in the urinary tract. The EU's HMPC lists bearberry leaf as a traditional remedy for complaints of mild, recurrent lower urinary tract infections – only in adult women, no longer than one week; if complaints do not ease after four days or worsen, medical help is needed. Kidney disease is a contraindication, pregnancy is advised against because arbutin burdened mother and fetus in animal studies. The tea is often prepared as a cold maceration so that fewer tannins enter the brew and the stomach is less irritated. The urine may turn greenish-brown in the process – this is harmless."
+  },
+  "teaser": {
+    "de": "Das Blatt mit dem Arbutin: traditionell bei Beschwerden leichter Harnwegsinfekte – nur für erwachsene Frauen und höchstens eine Woche.",
+    "en": "The leaf with arbutin: traditionally for complaints of mild urinary tract infections – adult women only and no longer than one week."
+  },
+  "uses": [
+    {
+      "form": "tea",
+      "target": [
+        "urinary"
+      ],
+      "internal_external": "internal",
+      "plant_part": "leaf",
+      "evidence_level": "traditional",
+      "preparation": {
+        "amount_dry_g": {
+          "min": 3,
+          "max": 3
+        },
+        "water_ml": 150,
+        "doses_per_day": 3,
+        "max_duration_weeks": 1,
+        "instructions": {
+          "de": "Orientierung: ca. 3 g fein zerkleinerte Blätter mit 150 ml kaltem Wasser ansetzen, 6–12 Stunden ziehen lassen, abseihen und trinken (nicht erhitzen). Genaue Dosis der Monographie bzw. Packung folgen; höchstens 1 Woche.",
+          "en": "Guide: soak about 3 g finely cut leaves in 150 ml cold water for 6–12 hours, strain and drink (do not heat). Follow the monograph or package for the exact dose; 1 week at most."
+        }
+      },
+      "age_restriction": {
+        "min_age": 18,
+        "note": {
+          "de": "Laut EU-Monographie nur für Erwachsene (Frauen); nicht für Männer, Kinder und Jugendliche unter 18.",
+          "en": "Per the EU monograph adults only (women); not for men, children or adolescents under 18."
+        }
+      },
+      "description": {
+        "de": "Kaltauszug aus Bärentraubenblättern bei Beschwerden leichter, wiederkehrender Harnwegsinfekte: von der EU als traditionelle Anwendung bei erwachsenen Frauen geführt; höchstens eine Woche.",
+        "en": "Cold maceration of bearberry leaves for complaints of mild, recurrent urinary tract infections: listed by the EU as traditional use in adult women; one week at most."
+      },
+      "source_ids": [
+        "src_ema_uvae_ursi_folium",
+        "src_wp_de_arctostaphylos_uva_ursi"
+      ]
+    },
+    {
+      "form": "tea",
+      "target": [
+        "urinary"
+      ],
+      "internal_external": "internal",
+      "plant_part": "leaf",
+      "evidence_level": "traditional",
+      "preparation": {
+        "max_duration_weeks": 1,
+        "instructions": {
+          "de": "Nach Packungsangabe zubereiten (Filterbeutel). Nicht länger als 1 Woche; Beschwerden über 4 Tage oder Fieber/Blut im Urin: sofort ärztlich abklären.",
+          "en": "Prepare per package (tea bags). Not longer than 1 week; complaints over 4 days or fever/blood in urine: see a doctor at once."
+        }
+      },
+      "description": {
+        "de": "Heißer Aufguss oder Fertigtee als Alternative: enthält mehr Gerbstoffe, die Übelkeit und Magenreizung begünstigen können; deshalb wird der Kaltauszug bevorzugt.",
+        "en": "Hot infusion or ready-made tea as an alternative: contains more tannins, which can encourage nausea and stomach irritation; hence the cold maceration is preferred."
+      },
+      "source_ids": [
+        "src_ema_uvae_ursi_folium",
+        "src_pfaf_arctostaphylos_uva_ursi"
+      ]
+    },
+    {
+      "form": "raw",
+      "target": [
+        "nutrition"
+      ],
+      "internal_external": "internal",
+      "plant_part": "fruit",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Die roten Beeren gelten als essbar, schmecken aber mehlig-fad (daher „Mehlbeere“); sie werden gekocht oder getrocknet verwendet. Eine arzneiliche Anwendung gibt es nicht.",
+        "en": "The red berries are regarded as edible but taste mealy and bland; they are used cooked or dried. There is no medicinal use."
+      },
+      "source_ids": [
+        "src_wp_en_arctostaphylos_uva_ursi",
+        "src_pfaf_arctostaphylos_uva_ursi"
+      ]
+    }
+  ],
+  "season": {
+    "active_months": [
+      4,
+      5,
+      9,
+      10
+    ],
+    "harvest_part": {
+      "de": "Blätter (Frühjahr oder Herbst)",
+      "en": "leaves (spring or autumn)"
+    }
+  },
+  "safety": {
+    "warnings": {
+      "de": "Nur bei erwachsenen Frauen und höchstens eine Woche anwenden; Männer, Kinder und Jugendliche nicht. Nicht bei Nierenerkrankungen, nicht in der Schwangerschaft und Stillzeit (Arbutin zeigte in Tierstudien Mutter-Fötus-Belastung). Bei Fieber, Blut im Urin, Rücken- oder Flankenschmerzen oder Beschwerden über 4 Tage: sofort ärztlich abklären – möglicherweise Nierenbeteiligung. Nicht mit Mitteln kombinieren, die den Harn ansäuern (z. B. Vitamin C in hoher Dosis, Preiselbeersaft): sie schwächen die Wirkung. Der Urin kann sich grünlich verfärben. Für Haustiere liegt keine ASPCA-Einstufung vor; die Pflanze gilt hier daher nicht als nachweislich ungefährlich.",
+      "en": "Use only in adult women and for at most one week; not for men, children or adolescents. Not with kidney disease, not in pregnancy and breastfeeding (arbutin showed maternal-fetal burden in animal studies). See a doctor at once with fever, blood in urine, back or flank pain or complaints over 4 days – the kidneys may be involved. Do not combine with agents that acidify urine (e.g. high-dose vitamin C, cranberry juice): they weaken the effect. Urine may turn greenish. No ASPCA classification exists for pets, so the plant is not marked as proven safe for animals here."
+    },
+    "external_only": false,
+    "toxicity_level": "caution",
+    "pregnancy": {
+      "status": "contraindicated",
+      "note": {
+        "de": "Nicht empfohlen: Arbutin belastete in Tierstudien Mutter und Fötus.",
+        "en": "Not recommended: arbutin burdened mother and fetus in animal studies."
+      }
+    },
+    "lactation": {
+      "status": "contraindicated",
+      "note": {
+        "de": "Nicht empfohlen (mangels Daten).",
+        "en": "Not recommended (lack of data)."
+      }
+    },
+    "children": {
+      "status": "contraindicated",
+      "note": {
+        "de": "Unter 18 Jahren nicht anwenden.",
+        "en": "Do not use under 18."
+      }
+    },
+    "drug_interactions": [
+      {
+        "drug_class": "Harnsäuernde Mittel (hochdosiertes Vitamin C, Methionin, saure Säfte)",
+        "mechanism": {
+          "de": "Arbutin wirkt im alkalischen Harn; Ansäuerung kann die Wirkung abschwächen.",
+          "en": "Arbutin works in alkaline urine; acidification can weaken the effect."
+        },
+        "severity": "monitor"
+      },
+      {
+        "drug_class": "Weitere Gerbstoffhaltige Präparate und Eisen",
+        "mechanism": {
+          "de": "Gerbstoffe können die Eisenaufnahme verringern und den Magen reizen; Abstand halten.",
+          "en": "Tannins can reduce iron absorption and irritate the stomach; keep apart."
+        },
+        "severity": "caution"
+      }
+    ],
+    "contraindications": [
+      {
+        "de": "Nierenerkrankungen.",
+        "en": "Kidney disease."
+      },
+      {
+        "de": "Schwangerschaft und Stillzeit.",
+        "en": "Pregnancy and breastfeeding."
+      },
+      {
+        "de": "Männer, Kinder und Jugendliche unter 18 Jahren.",
+        "en": "Men, children and adolescents under 18."
+      },
+      {
+        "de": "Überempfindlichkeit gegen Arbutin oder Hydrochinon.",
+        "en": "Hypersensitivity to arbutin or hydroquinone."
+      }
+    ],
+    "max_continuous_use_weeks": 1
+  },
+  "classical_quotes": [],
+  "sources": [
+    {
+      "id": "src_ema_uvae_ursi_folium",
+      "type": "monograph",
+      "title": "EMA — European Union herbal monograph on Arctostaphylos uva-ursi (L.) Spreng., folium (Uvae ursi folium)",
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/uvae-ursi-folium",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_wp_de_arctostaphylos_uva_ursi",
+      "type": "wikipedia",
+      "title": "Echte Bärentraube (Wikipedia DE)",
+      "url": "https://de.wikipedia.org/wiki/Echte_B%C3%A4rentraube",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_wp_en_arctostaphylos_uva_ursi",
+      "type": "wikipedia",
+      "title": "Arctostaphylos uva-ursi (Wikipedia EN)",
+      "url": "https://en.wikipedia.org/wiki/Arctostaphylos_uva-ursi",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_pfaf_arctostaphylos_uva_ursi",
+      "type": "book",
+      "title": "Plants For A Future — Arctostaphylos uva-ursi",
+      "url": "https://www.pfaf.org/user/Plant.aspx?LatinName=Arctostaphylos+uva-ursi",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "image": {
+    "filename": "arctostaphylos-uva-ursi.webp",
+    "alt": {
+      "de": "Echte Bärentraube (Arctostaphylos uva-ursi) mit immergrünen Blättern und weiß-rosa Blüten",
+      "en": "Bearberry (Arctostaphylos uva-ursi) with evergreen leaves and white-pink flowers"
+    },
+    "license": "CC BY-SA 4.0",
+    "author": "Pmau",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Arctostaphylos_uva-ursi_-_img_25648.jpg"
+  },
+  "constituents": [
+    {
+      "name": "Arbutin (Hydrochinon-Glucosid)",
+      "category": "glycoside",
+      "percent_range": "ab 7 %",
+      "plant_part": "leaf",
+      "note": {
+        "de": "Hauptwirkstoff; wird im Körper zu Hydrochinon gespalten, das im Harn keimhemmend wirkt. Ph. Eur.: Mindestgehalt 7 % wasserfreies Arbutin in der Droge.",
+        "en": "Main active; split in the body to hydroquinone, which is germ-inhibiting in urine. Ph. Eur.: minimum 7 % anhydrous arbutin in the drug."
+      }
+    },
+    {
+      "name": "Methylarbutin",
+      "category": "glycoside",
+      "plant_part": "leaf",
+      "note": {
+        "de": "Begleit-Glykosid des Arbutins; ebenfalls zu Hydrochinon-Derivaten spaltbar.",
+        "en": "Accompanying glycoside of arbutin; likewise cleavable to hydroquinone derivatives."
+      }
+    },
+    {
+      "name": "Gerbstoffe (Gallotannine, Ellagitannine)",
+      "category": "tannin",
+      "plant_part": "leaf",
+      "note": {
+        "de": "Verantwortlich für Magenreizung und Übelkeit bei heißen Zubereitungen; Grund für den Kaltauszug.",
+        "en": "Responsible for stomach irritation and nausea with hot preparations; reason for the cold maceration."
+      }
+    },
+    {
+      "name": "Flavonoide (Hyperosid, Quercetin-Derivate)",
+      "category": "flavonoid",
+      "plant_part": "leaf",
+      "note": {
+        "de": "Begleitstoffe, im Labor antioxidativ.",
+        "en": "Accompanying compounds, antioxidant in the lab."
+      }
+    },
+    {
+      "name": "Triterpene (Ursolsäure)",
+      "category": "other",
+      "plant_part": "leaf",
+      "note": {
+        "de": "Typischer Begleitstoff der Heidekrautgewächse; Laborbefunde zu entzündungshemmender Wirkung.",
+        "en": "Typical accompanying compound of heath-family plants; lab findings of anti-inflammatory effect."
+      }
+    },
+    {
+      "name": "Iridoide (Monotropein) und Phenolsäuren (Gallus-, Ellagsäure)",
+      "category": "glycoside",
+      "plant_part": "leaf",
+      "note": {
+        "de": "Weitere Begleitstoffe; Bedeutung für die Anwendung gering.",
+        "en": "Further accompanying compounds; minor relevance for use."
+      }
+    }
+  ],
+  "harvest": [
+    {
+      "plant_part": "leaf",
+      "best_months": [
+        4,
+        5,
+        9,
+        10
+      ],
+      "time_of_day": {
+        "de": "Trockene Tage; ältere, ausgewachsene, grüne Blätter ohne braune Flecken, nur wo Sammeln erlaubt ist (Bestände sind regional geschützt).",
+        "en": "Dry days; older, fully grown, green leaves without brown spots, only where collecting is permitted (stands are regionally protected)."
+      },
+      "drying": {
+        "de": "Blätter einzeln oder in Zweigen bei höchstens 40 °C im Schatten trocknen; die Droge bleibt derb und dunkelgrün. Nicht überhitzen.",
+        "en": "Dry leaves singly or on sprigs at no more than 40 °C in shade; the drug stays tough and dark green. Do not overheat."
+      },
+      "storage_months": 12,
+      "storage_condition": {
+        "de": "Luftdicht, dunkel, trocken; innerhalb eines Jahres verbrauchen.",
+        "en": "Airtight, dark, dry; use within a year."
+      }
+    }
+  ]
+}

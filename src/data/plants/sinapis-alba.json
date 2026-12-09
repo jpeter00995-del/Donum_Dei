@@ -1,0 +1,304 @@
+{
+  "slug": "sinapis-alba",
+  "kingdom": "plant",
+  "names": {
+    "de": "Weißer Senf",
+    "en": "White mustard",
+    "latin": "Sinapis alba"
+  },
+  "family": {
+    "de": "Kreuzblütengewächse",
+    "en": "Cabbage family",
+    "latin": "Brassicaceae"
+  },
+  "teaser": {
+    "de": "Schnellwüchsiger, einjähriger Kreuzblütler: liefert gelbe Senfkörner für Senf und Einlegegewürz, junge Blätter und Sprossen für die Küche und dient als Gründüngung und Bienenweide.",
+    "en": "Fast-growing annual crucifer: provides yellow mustard seeds for mustard and pickling spice, young leaves and sprouts for the kitchen, and serves as green manure and bee pasture."
+  },
+  "description": {
+    "de": "Der Weiße Senf (auch Gelbsenf) ist eine einjährige, 30 bis 100 Zentimeter hohe Pflanze mit gefiederten, rauhhaarigen Blättern und leuchtend gelben Blüten in Trauben. Aus den Blüten entstehen borstige Schoten, in denen hellgelbe, kugelige Samen von etwa zwei Millimeter Durchmesser sitzen. Die Art stammt aus dem Mittelmeerraum und wird heute weltweit angebaut. Die Samen schmecken beim Zerkauen zunächst mild und dann beißend scharf; die Schärfe entsteht erst, wenn das Enzym Myrosinase das Glucosinolat Sinalbin aufspaltet, sobald die Körner angefeuchtet werden. Im Gegensatz zum Senföl des Schwarzen Senfs ist der entstehende Stoff nicht flüchtig, sondern brennt eher auf Zunge und Haut, ohne in die Nase zu steigen. Als Gewürz dient der Weiße Senf in Senfsorten, Mixed Pickles und Wurst. Im Garten wird er wegen seiner Schnellwüchsigkeit, tiefen Wurzel und der Bienenweide als Gründüngung ausgesät. Als Kreuzblütler kann er allerdings die Kohlhernie übertragen und gehört deshalb nicht in Beete mit Kohlgemüse.",
+    "en": "White mustard (also yellow mustard) is an annual plant 30 to 100 centimetres tall with pinnate, rough-haired leaves and bright yellow flowers in racemes. The flowers develop into bristly pods holding pale yellow, round seeds about two millimetres across. The species comes from the Mediterranean and is now grown worldwide. The seeds taste mild at first when chewed and then bite sharply; the pungency arises only when the enzyme myrosinase breaks down the glucosinolate sinalbin once the grains are moistened. Unlike the mustard oil of black mustard, the compound formed is not volatile but burns on tongue and skin without rising into the nose. As a spice, white mustard goes into mustard blends, mixed pickles and sausage. In the garden it is sown as green manure thanks to its fast growth, deep roots and value for bees. As a crucifer, however, it can carry clubroot and therefore does not belong in beds with cabbage crops."
+  },
+  "uses": [
+    {
+      "form": "spice",
+      "target": [
+        "seasoning",
+        "mustard",
+        "pickling"
+      ],
+      "internal_external": "internal",
+      "plant_part": "seed",
+      "evidence_level": "traditional",
+      "source_ids": [
+        "wiki_en",
+        "wiki_de"
+      ],
+      "description": {
+        "de": "Gelbe Senfkörner sind Grundlage vieler Senfsorten (mit Essig, Wasser und Salz angerührt) und gehören in Gewürzgurken, Mixed Pickles, Sauerkraut und Brühwürste. Die Schärfe entfaltet sich erst nach Wasserkontakt; kaltes Wasser macht den Senf schärfer als heißes, das das Enzym zerstört.",
+        "en": "Yellow mustard seeds are the base of many mustards (mixed with vinegar, water and salt) and go into pickled gherkins, mixed pickles, sauerkraut and boiled sausages. The pungency develops only after contact with water; cold water makes mustard sharper than hot, which destroys the enzyme."
+      }
+    },
+    {
+      "form": "raw",
+      "target": [
+        "salad",
+        "garnish",
+        "sprouts"
+      ],
+      "internal_external": "internal",
+      "plant_part": "leaf",
+      "evidence_level": "traditional",
+      "source_ids": [
+        "wiki_de"
+      ],
+      "description": {
+        "de": "Junge Blätter und die als Kresse gezogenen Keimlinge ('Senfkresse') geben Salaten, Quark und Brot eine pikante, kressenartige Schärfe. Sie sind bereits nach etwa einer Woche erntereif.",
+        "en": "Young leaves and the seedlings grown as cress ('mustard cress') give salads, quark and bread a piquant, cress-like heat. They are ready to harvest after about a week."
+      }
+    },
+    {
+      "form": "compress",
+      "target": [
+        "warming (traditional)",
+        "chest cold (traditional)"
+      ],
+      "internal_external": "external",
+      "plant_part": "seed",
+      "evidence_level": "folk",
+      "source_ids": [
+        "wiki_de"
+      ],
+      "description": {
+        "de": "Senfmehl-Auflagen (Senfpflaster, Senfwickel) werden traditionell zur Hautreizung bei Erkältung und Muskelverspannung aufgelegt. Die Haut rötet sich und erwärmt sich; bei zu langer Auflage drohen Hautschäden oder Blasen. Die Anwendung ist nur nach Anleitung und kurz (wenige Minuten, bei Rötung sofort entfernen) vertretbar und für Kinder ungeeignet.",
+        "en": "Mustard-flour poultices (mustard plasters, wraps) are traditionally applied to irritate the skin for colds and muscle tension. The skin reddens and warms; if left on too long, skin damage or blisters may follow. Use is defensible only as directed and briefly (a few minutes, remove at once on redness) and is unsuitable for children."
+      }
+    },
+    {
+      "form": "raw",
+      "target": [
+        "green manure",
+        "bee pasture",
+        "soil loosening"
+      ],
+      "internal_external": "external",
+      "plant_part": "whole_plant",
+      "evidence_level": "folk",
+      "source_ids": [
+        "wiki_de"
+      ],
+      "description": {
+        "de": "Als Zwischenfrucht gesät, deckt Gelbsenf den Boden in wenigen Wochen, unterdrückt Unkraut, lockert mit seinen Wurzeln und liefert Bienen Nektar. Vor der Samenreife untergraben oder abmähen, sonst versamt er sich.",
+        "en": "Sown as a catch crop, white mustard covers the soil within weeks, suppresses weeds, loosens it with its roots and provides nectar for bees. Dig in or mow before seed set, otherwise it self-seeds."
+      }
+    }
+  ],
+  "season": {
+    "active_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "harvest_part": {
+      "de": "Samen, junge Blätter, Keimlinge",
+      "en": "Seeds, young leaves, seedlings"
+    }
+  },
+  "harvest": [
+    {
+      "plant_part": "seed",
+      "best_months": [
+        8,
+        9
+      ],
+      "time_of_day": {
+        "de": "Die Schoten werden geerntet, sobald sie gelb-braun werden, aber noch geschlossen sind; später platzen sie auf und verstreuen die Samen.",
+        "en": "Pods are picked when they turn yellow-brown but are still closed; later they burst and scatter the seeds."
+      },
+      "drying": {
+        "de": "Ganze Pflanzen oder Schotenbüschel an einem luftigen, trockenen Platz auf einem Tuch nachtrocknen und danach ausdreschen.",
+        "en": "Finish drying whole plants or pod bunches in an airy, dry place on a cloth, then thresh them."
+      },
+      "storage_months": 24,
+      "storage_condition": {
+        "de": "Trocken, dunkel und luftdicht; ganze Körner halten ihre Schärfe über Jahre.",
+        "en": "Dry, dark and airtight; whole grains keep their pungency for years."
+      }
+    }
+  ],
+  "safety": {
+    "external_only": false,
+    "toxicity_level": "caution",
+    "warnings": {
+      "de": "Senfsamen und -blätter sind als Lebensmittel in üblichen Mengen unbedenklich. Hautreizung: Senfmehl-Auflagen können bei zu langer Anwendung Verbrennungen und Blasen verursachen; nie auf geschädigte Haut, nie auf Kinder. Innerlich in großen Mengen können die scharfen Senfstoffe Magen und Darm reizen; bei Magen-Darm-Geschwüren und Nierenerkrankungen Zurückhaltung. Senf ist ein häufiges Allergen (kennzeichnungspflichtig in der EU). Als Kreuzblütler enthält er Glucosinolate, die in sehr großen Mengen die Schilddrüse beeinflussen können. Haustiere: keine ASPCA-Einstufung für Sinapis alba; Tieren keinen Senf oder Senfsaat geben.",
+      "en": "Mustard seeds and leaves are harmless as food in usual amounts. Skin irritation: mustard-flour poultices can cause burns and blisters if left on too long; never on damaged skin, never on children. Taken by mouth in large amounts the sharp mustard compounds can irritate stomach and gut; caution with gastrointestinal ulcers and kidney disease. Mustard is a common allergen (labelling mandatory in the EU). As a crucifer it contains glucosinolates, which in very large amounts can affect the thyroid. Pets: no ASPCA classification for Sinapis alba; do not give animals mustard or mustard seed."
+    },
+    "pregnancy": {
+      "status": "safe",
+      "note": {
+        "de": "Als Würzmittel in üblichen Mengen im Essen unbedenklich. Senfauflagen und konzentrierte Zubereitungen meiden.",
+        "en": "Harmless as a seasoning in usual food amounts. Avoid mustard poultices and concentrated preparations."
+      }
+    },
+    "lactation": {
+      "status": "safe",
+      "note": {
+        "de": "Als Würzmittel in üblichen Mengen unbedenklich.",
+        "en": "Harmless as a seasoning in usual amounts."
+      }
+    },
+    "children": {
+      "status": "caution",
+      "note": {
+        "de": "Als Würzmittel in kleinen Mengen unbedenklich. Keine Senfauflagen bei Kindern (Verbrennungsgefahr).",
+        "en": "Harmless as a seasoning in small amounts. No mustard poultices on children (risk of burns)."
+      }
+    },
+    "contraindications": [
+      {
+        "de": "Senfallergie.",
+        "en": "Mustard allergy."
+      },
+      {
+        "de": "Senfmehl-Auflagen auf verletzter, entzündeter oder empfindlicher Haut sowie bei Kindern.",
+        "en": "Mustard-flour poultices on injured, inflamed or sensitive skin and on children."
+      },
+      {
+        "de": "Innerliche Anwendung größerer Mengen bei Magen-Darm-Geschwüren und Nierenerkrankungen.",
+        "en": "Internal use of larger amounts in gastrointestinal ulcers and kidney disease."
+      }
+    ]
+  },
+  "constituents": [
+    {
+      "name": "Sinalbin (Glucosinolat)",
+      "category": "glycoside",
+      "plant_part": "seed",
+      "note": {
+        "de": "Vorstufe der Schärfe; wird durch Myrosinase zu 4-Hydroxybenzylisothiocyanat gespalten.",
+        "en": "Precursor of the pungency; split by myrosinase into 4-hydroxybenzyl isothiocyanate."
+      }
+    },
+    {
+      "name": "Myrosinase",
+      "category": "other",
+      "plant_part": "seed",
+      "note": {
+        "de": "Enzym, das die Schärfe erst bei Wasserkontakt freisetzt.",
+        "en": "Enzyme that releases the pungency only on contact with water."
+      }
+    },
+    {
+      "name": "Sinapin",
+      "category": "alkaloid",
+      "plant_part": "seed",
+      "note": {
+        "de": "Cholin-Ester der Sinapinsäure; schmeckt bitter.",
+        "en": "Choline ester of sinapic acid; tastes bitter."
+      }
+    },
+    {
+      "name": "Fettes Öl",
+      "category": "other",
+      "plant_part": "seed",
+      "percent_range": "ca. 25–35 %",
+      "note": {
+        "de": "Wird als Senföl ausgepresst; reich an Erucasäure.",
+        "en": "Pressed as mustard oil; rich in erucic acid."
+      }
+    },
+    {
+      "name": "Schleimstoffe der Samenschale",
+      "category": "mucilage",
+      "plant_part": "seed",
+      "note": {
+        "de": "Quellen in Wasser und binden Senf-Emulsionen.",
+        "en": "Swell in water and help bind mustard emulsions."
+      }
+    },
+    {
+      "name": "Vitamin C und Folat",
+      "category": "vitamin",
+      "plant_part": "leaf"
+    }
+  ],
+  "classical_quotes": [],
+  "image": {
+    "filename": "sinapis-alba.webp",
+    "alt": {
+      "de": "Weißer Senf (Sinapis alba), blühender Zweig, Tafel aus Köhlers Medizinal-Pflanzen",
+      "en": "White mustard (Sinapis alba), flowering branch, plate from Köhler's Medizinal-Pflanzen"
+    },
+    "license": "Public domain",
+    "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sinapis_alba_-_Köhler–s_Medizinal-Pflanzen-265.jpg"
+  },
+  "garden_meta": {
+    "climate_zones": [
+      "5a",
+      "5b",
+      "6a",
+      "6b",
+      "7a",
+      "7b",
+      "8a",
+      "8b",
+      "9a",
+      "9b",
+      "4a",
+      "4b"
+    ],
+    "sowing_window": {
+      "outdoor_direct": {
+        "start_month": 3,
+        "end_month": 8
+      }
+    },
+    "harvest_window": {
+      "start_month": 5,
+      "end_month": 9
+    },
+    "days_to_harvest": 40,
+    "spacing_cm": 10,
+    "garden_type": [
+      "raised_bed",
+      "field"
+    ],
+    "difficulty": 1
+  },
+  "companion_planting": {
+    "good_partners": [],
+    "bad_partners": [],
+    "source": "Keine Partner-Einträge: Beziehungen müssen beidseitig in den Partnerdateien stehen (Folgeaufgabe, siehe Bericht)"
+  },
+  "permaculture_functions": [
+    "ground_cover",
+    "pollinator_attractor",
+    "root_loosener"
+  ],
+  "sources": [
+    {
+      "id": "wiki_en",
+      "type": "wikipedia",
+      "title": "White mustard — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sinapis_alba",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "wiki_de",
+      "type": "wikipedia",
+      "title": "Weißer Senf — Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fer_Senf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "commons_img",
+      "type": "commons",
+      "title": "File:Sinapis alba - Köhler–s Medizinal-Pflanzen-265.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sinapis_alba_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-265.jpg",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

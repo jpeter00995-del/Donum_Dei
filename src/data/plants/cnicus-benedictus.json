@@ -1,0 +1,271 @@
+{
+  "slug": "cnicus-benedictus",
+  "names": {
+    "de": "Benediktenkraut (Kardobenedikte)",
+    "en": "Blessed thistle",
+    "latin": "Cnicus benedictus"
+  },
+  "family": {
+    "de": "Korbblütengewächse",
+    "en": "Daisy family",
+    "latin": "Asteraceae"
+  },
+  "description": {
+    "de": "Das Benediktenkraut ist eine einjährige, stachelige Distel mit gelben Blütenköpfen aus dem Mittelmeerraum, die schon in mittelalterlichen Klostergärten angebaut wurde. Genutzt wird das blühende Kraut wegen seiner intensiven Bitterkeit. Der HMPC der EU erkennt zwei traditionelle Anwendungen an: vorübergehende Appetitlosigkeit sowie die Linderung von Verdauungsbeschwerden (Dyspepsie) und leichten krampfartigen Magen-Darm-Beschwerden – belegt durch langjährigen Gebrauch, nicht durch Studien. Als Dosierung nennt die Monographie für Tee 1,5 bis 3 g in 150 ml Wasser bis dreimal täglich, als Pulver 1 bis 2 g bis dreimal täglich. Hauptwirkstoff ist der Bitterstoff Cnicin, der über den Geschmack die Magensaft- und Gallebildung anregt; Gegenanzeige ist die Überempfindlichkeit gegen Korbblütler. Bei Magengeschwür ist Zurückhaltung geboten, weil Bitterstoffe die Säurebildung fördern.",
+    "en": "Blessed thistle is an annual, spiny thistle with yellow flower heads from the Mediterranean that was already grown in medieval monastery gardens. The flowering herb is used for its intense bitterness. The EU's HMPC recognises two traditional uses: temporary loss of appetite and relief of digestive complaints (dyspepsia) and mild spasmodic gastrointestinal disorders – supported by long use, not by studies. For tea, the monograph gives 1.5 to 3 g in 150 ml water up to three times daily, as powder 1 to 2 g up to three times daily. The main active is the bitter principle cnicin, which stimulates gastric juice and bile through taste; hypersensitivity to Asteraceae is a contraindication. With stomach ulcer, caution is advised because bitters promote acid production."
+  },
+  "teaser": {
+    "de": "Die Kloster-Distel mit dem Bitterstoff Cnicin: traditionell bei Appetitlosigkeit und leichten Verdauungsbeschwerden.",
+    "en": "The monastery thistle with the bitter principle cnicin: traditionally for poor appetite and mild digestive complaints."
+  },
+  "uses": [
+    {
+      "form": "tea",
+      "target": [
+        "digestion"
+      ],
+      "internal_external": "internal",
+      "plant_part": "aerial_parts",
+      "evidence_level": "traditional",
+      "preparation": {
+        "amount_dry_g": {
+          "min": 1.5,
+          "max": 3
+        },
+        "water_ml": 150,
+        "steep_min": 10,
+        "doses_per_day": 3,
+        "max_duration_weeks": 2,
+        "instructions": {
+          "de": "1,5–3 g getrocknetes Kraut mit 150 ml kochendem Wasser übergießen, 10 Minuten ziehen lassen, abseihen; bis zu 3× täglich eine Tasse, 15–30 Minuten vor dem Essen. Bei Beschwerden über 2 Wochen ärztlich abklären.",
+          "en": "Pour 150 ml boiling water over 1.5–3 g dried herb, steep 10 minutes, strain; up to 3 cups daily, 15–30 minutes before meals. See a doctor if complaints last over 2 weeks."
+        }
+      },
+      "age_restriction": {
+        "min_age": 12,
+        "note": {
+          "de": "Anwendung bei Kindern und Jugendlichen unter 12 Jahren nicht belegt.",
+          "en": "Use in children and adolescents under 12 not established."
+        }
+      },
+      "description": {
+        "de": "Bitter-Tee bei vorübergehender Appetitlosigkeit: laut EU-Monographie traditionell angewendet; der Bitterstoff regt über den Geschmack die Verdauungssäfte an.",
+        "en": "Bitter tea for temporary loss of appetite: traditionally used per the EU monograph; the bitter principle stimulates digestive juices via taste."
+      },
+      "source_ids": [
+        "src_ema_cnici_benedicti_herba",
+        "src_wp_de_cnicus_benedictus"
+      ]
+    },
+    {
+      "form": "raw",
+      "target": [
+        "digestion"
+      ],
+      "internal_external": "internal",
+      "plant_part": "aerial_parts",
+      "evidence_level": "traditional",
+      "preparation": {
+        "amount_dry_g": {
+          "min": 1,
+          "max": 2
+        },
+        "doses_per_day": 3,
+        "max_duration_weeks": 2,
+        "instructions": {
+          "de": "Pulverform nur als geprüftes Fertigprodukt oder Apothekenpulver verwenden; 1–2 g bis 3× täglich, nicht länger als 2 Wochen ohne ärztlichen Rat.",
+          "en": "Powder only as a tested ready-made product or pharmacy powder; 1–2 g up to 3 times daily, not beyond 2 weeks without medical advice."
+        }
+      },
+      "description": {
+        "de": "Pulver (Kräuterpulver in Kapseln oder in Wasser angerührt) bei Verdauungsbeschwerden und leichten krampfartigen Magen-Darm-Störungen: 1–2 g, bis 3× täglich – so nennt es die EU-Monographie.",
+        "en": "Powder (herb powder in capsules or stirred into water) for digestive complaints and mild spasmodic gastrointestinal disorders: 1–2 g, up to 3 times daily – as the EU monograph states."
+      },
+      "source_ids": [
+        "src_ema_cnici_benedicti_herba",
+        "src_wp_en_cnicus_benedictus"
+      ]
+    },
+    {
+      "form": "tincture",
+      "target": [
+        "digestion"
+      ],
+      "internal_external": "internal",
+      "plant_part": "aerial_parts",
+      "evidence_level": "folk",
+      "description": {
+        "de": "Bitter-Auszüge (Tinktur, Bitterlikör) gehören zur klösterlichen Tradition als Aperitif-Bitter. Für Tinkturen gibt es keine eigene EU-Dosisangabe; die Wirkung beruht auf dem Bittergeschmack.",
+        "en": "Bitter extracts (tincture, bitter liqueur) belong to monastic tradition as aperitif bitters. For tinctures there is no dose statement of its own in the EU monograph; the effect rests on bitter taste."
+      },
+      "source_ids": [
+        "src_wp_de_cnicus_benedictus",
+        "src_pfaf_cnicus_benedictus"
+      ]
+    }
+  ],
+  "season": {
+    "active_months": [
+      6,
+      7,
+      8
+    ],
+    "harvest_part": {
+      "de": "blühendes Kraut",
+      "en": "flowering herb"
+    }
+  },
+  "safety": {
+    "warnings": {
+      "de": "Nicht anwenden bei Überempfindlichkeit gegen Korbblütler (Arnika, Kamille, Beifuß). Bei Magengeschwür oder Reflux Zurückhaltung: Bitterstoffe fördern die Magensäure. Beim Sammeln beachten: Stachelige Blätter können Hautverletzungen verursachen. Beschwerden über 2 Wochen oder mit Blut im Stuhl, Gewichtsverlust, anhaltendem Erbrechen: ärztlich abklären. Für Haustiere liegt keine ASPCA-Einstufung vor; die Pflanze gilt hier daher nicht als nachweislich ungefährlich.",
+      "en": "Do not use with hypersensitivity to Asteraceae (arnica, chamomile, mugwort). Caution with stomach ulcer or reflux: bitters promote gastric acid. When collecting note: spiny leaves can cause skin injuries. See a doctor if complaints last over 2 weeks or come with blood in stool, weight loss or persistent vomiting. No ASPCA classification exists for pets, so the plant is not marked as proven safe for animals here."
+    },
+    "external_only": false,
+    "toxicity_level": "none",
+    "pregnancy": {
+      "status": "unknown",
+      "note": {
+        "de": "Keine ausreichenden Daten; Anwendung nicht empfohlen.",
+        "en": "Insufficient data; use not recommended."
+      }
+    },
+    "lactation": {
+      "status": "unknown",
+      "note": {
+        "de": "Keine ausreichenden Daten; Anwendung nicht empfohlen. Traditionell als „milchfördernd“ genannt, aber nicht belegt.",
+        "en": "Insufficient data; use not recommended. Traditionally named as “milk-promoting” but unproven."
+      }
+    },
+    "children": {
+      "status": "unknown",
+      "note": {
+        "de": "Unter 12 Jahren nicht belegt.",
+        "en": "Not established under 12."
+      }
+    },
+    "drug_interactions": [],
+    "contraindications": [
+      {
+        "de": "Überempfindlichkeit gegen Korbblütler (Asteraceae/Compositae).",
+        "en": "Hypersensitivity to Asteraceae (Compositae)."
+      },
+      {
+        "de": "Vorsicht bei Magen- und Zwölffingerdarmgeschwür.",
+        "en": "Caution with gastric and duodenal ulcer."
+      }
+    ],
+    "max_continuous_use_weeks": 2
+  },
+  "classical_quotes": [],
+  "sources": [
+    {
+      "id": "src_ema_cnici_benedicti_herba",
+      "type": "monograph",
+      "title": "EMA — European Union herbal monograph on Cnicus benedictus L., herba (Cnici benedicti herba)",
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/cnici-benedicti-herba",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_wp_de_cnicus_benedictus",
+      "type": "wikipedia",
+      "title": "Benediktenkraut (Wikipedia DE)",
+      "url": "https://de.wikipedia.org/wiki/Benediktenkraut",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_wp_en_cnicus_benedictus",
+      "type": "wikipedia",
+      "title": "Cnicus (Wikipedia EN)",
+      "url": "https://en.wikipedia.org/wiki/Cnicus",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "src_pfaf_cnicus_benedictus",
+      "type": "book",
+      "title": "Plants For A Future — Cnicus benedictus",
+      "url": "https://www.pfaf.org/user/Plant.aspx?LatinName=Cnicus+benedictus",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "image": {
+    "filename": "cnicus-benedictus.webp",
+    "alt": {
+      "de": "Benediktenkraut (Cnicus benedictus) mit gelbem Blütenkopf und stacheligen Blättern",
+      "en": "Blessed thistle (Cnicus benedictus) with yellow flower head and spiny leaves"
+    },
+    "license": "CC BY-SA 4.0",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centaurea_benedicta_kz03.jpg"
+  },
+  "constituents": [
+    {
+      "name": "Cnicin (Sesquiterpenlacton-Bitterstoff)",
+      "category": "sesquiterpene",
+      "percent_range": "0,2–0,7 %",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Hauptbitterstoff; regt über den Geschmack Magensaft- und Gallefluss an. Sensibilisierend bei Korbblütler-Allergie.",
+        "en": "Main bitter principle; stimulates gastric juice and bile flow via taste. Sensitising in Asteraceae allergy."
+      }
+    },
+    {
+      "name": "Lignane (Arctigenin, Trachelogenin)",
+      "category": "other",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Begleitstoffe mit Laborbefunden zu antibakterieller Aktivität; Bedeutung für die Anwendung unklar.",
+        "en": "Accompanying compounds with lab findings of antibacterial activity; relevance for use unclear."
+      }
+    },
+    {
+      "name": "Flavonoide",
+      "category": "flavonoid",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Übliche Pflanzenfarbstoffe, antioxidativ im Labor.",
+        "en": "Common plant pigments, antioxidant in the lab."
+      }
+    },
+    {
+      "name": "Gerbstoffe",
+      "category": "tannin",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Leicht zusammenziehend; tragen zum herben Geschmack des Tees bei.",
+        "en": "Mildly astringent; contribute to the harsh taste of the tea."
+      }
+    },
+    {
+      "name": "Ätherisches Öl (Spuren)",
+      "category": "essential_oil",
+      "plant_part": "aerial_parts",
+      "note": {
+        "de": "Geringe Mengen; spielen für die Wirkung eine untergeordnete Rolle.",
+        "en": "Small amounts; play a minor role in the effect."
+      }
+    }
+  ],
+  "harvest": [
+    {
+      "plant_part": "aerial_parts",
+      "best_months": [
+        6,
+        7,
+        8
+      ],
+      "time_of_day": {
+        "de": "Zur Blüte an einem trockenen Vormittag; mit Handschuhen wegen der Stacheln.",
+        "en": "At flowering on a dry morning; with gloves because of the spines."
+      },
+      "drying": {
+        "de": "Triebe bündeln, luftig und schattig bei höchstens 40 °C trocknen, bis sie brechen; zerkleinern, Stachelreste aussieben.",
+        "en": "Bundle shoots, dry airily and shaded at no more than 40 °C until they snap; chop, sieve out spine remains."
+      },
+      "storage_months": 12,
+      "storage_condition": {
+        "de": "Luftdicht, dunkel, trocken; innerhalb eines Jahres verbrauchen (Bitterkeit lässt nach).",
+        "en": "Airtight, dark, dry; use within a year (bitterness fades)."
+      }
+    }
+  ]
+}
